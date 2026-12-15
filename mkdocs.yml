@@ -96,5 +96,27 @@ nav:
       - Overview: testing/index.md
       - Test Design: testing/test-design.md
       - Bug Reporting: testing/bug-reporting.md
+      - Week 6: testing/week-06.md
+      - Week 7: testing/week-07.md
+      - Week 8: testing/week-08.md
+  - Test Automation:
+      - Week 9: automation/week-09.md
+      - Week 10: automation/week-10.md
+      - Week 11: automation/week-11.md
+      - Week 12: automation/week-12.md
+  - LLM Evaluation:
+      - Week 13: llm-evaluation/week-13.md
+      - Week 14: llm-evaluation/week-14.md
+      - Week 15: llm-evaluation/week-15.md
+      - Week 16: llm-evaluation/week-16.md
+  - RAG and Agent Evaluation:
+      - Week 17: rag-agent/week-17.md
+      - Week 18: rag-agent/week-18.md
+      - Week 19: rag-agent/week-19.md
+      - Week 20: rag-agent/week-20.md
+      - Week 21: rag-agent/week-21.md
   - Portfolio:
+      - Week 22: portfolio/week-22.md
+      - Week 23: portfolio/week-23.md
+      - Week 24: portfolio/week-24.md
       - Project Briefs: projects/index.md
