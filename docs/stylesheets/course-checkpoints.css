@@ -1,0 +1,7 @@
+.course-quiz{margin:2rem 0;padding:1.25rem;border:1px solid var(--md-default-fg-color--lightest);border-radius:.6rem;background:var(--md-code-bg-color)}
+.course-quiz .quiz-question{padding:.7rem;margin:.8rem 0;border:1px solid var(--md-default-fg-color--lightest);border-radius:.35rem}
+.course-quiz .quiz-option{display:block;margin:.45rem 0;cursor:pointer}
+.course-quiz .quiz-result{font-size:.85rem;margin:.3rem 0}
+.course-quiz .quiz-check{padding:.5rem 1rem;border:0;border-radius:.3rem;background:var(--md-primary-fg-color);color:white;cursor:pointer}
+.course-quiz .is-correct{border-color:#2e7d32}.course-quiz .is-incorrect{border-color:#c62828}
+.progress-stage-list{display:grid;gap:.75rem}.progress-stage{display:grid;grid-template-columns:1fr auto;gap:.25rem .75rem;padding:.9rem;border:1px solid var(--md-default-fg-color--lightest);border-radius:.45rem}.progress-stage small{grid-column:1/-1;color:var(--md-default-fg-color--light)}.progress-done{color:#2e7d32;font-weight:600}.progress-pending{color:var(--md-default-fg-color--light)}.progress-summary{font-size:1.2rem;font-weight:600}
