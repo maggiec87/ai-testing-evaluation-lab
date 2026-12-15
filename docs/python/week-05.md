@@ -1,32 +1,41 @@
 # Week 5 — Files, JSON, Exceptions, and HTTP Basics
 
-## Learning goals
+**Time:** six sessions × about two hours. **Prerequisite:** Weeks 1–4.
 
-- Read and write text files.
-- Parse JSON into Python data structures.
-- Handle expected errors with try/except.
-- Understand the basic shape of an HTTP request and response.
-- Prepare for API testing.
+## Outcomes
+Read and write files, serialize and parse JSON, handle expected exceptions, understand HTTP request/response structure, and make a basic API request.
+
+## Study plan
+
+| Session | Theory | Practice evidence |
+|---|---|---|
+| 1 | Paths and text files | Write and read a text file |
+| 2 | JSON serialization and parsing | Save and reload a dictionary |
+| 3 | Exceptions | Handle invalid numeric input |
+| 4 | HTTP request/response | Label request and response parts |
+| 5 | Requests and practice endpoint | Record response details |
+| 6 | File and error tests | Pass pytest suite |
 
 ## 1. Read and write files
 
-Use pathlib to work with file paths and read or write text.
+Use pathlib.Path to work with paths. Specify UTF-8 for text files.
 
-```python
+~~~python
 from pathlib import Path
 
-output_file = Path("study_log.txt")
-output_file.write_text("Week 5: file practice", encoding="utf-8")
-
-content = output_file.read_text(encoding="utf-8")
+log_file = Path("study_log.txt")
+log_file.write_text("Week 5 practice", encoding="utf-8")
+content = log_file.read_text(encoding="utf-8")
 print(content)
-```
+~~~
+
+A relative path is resolved from the current working directory.
 
 ## 2. JSON
 
-JSON is a common format for exchanging structured data over HTTP.
+JSON is a text format commonly used by web APIs. Python's json module converts Python values to JSON text and parses JSON text back into Python values.
 
-```python
+~~~python
 import json
 
 response_data = {
@@ -34,75 +43,121 @@ response_data = {
     "success": True,
     "message": "OK",
 }
-
 json_text = json.dumps(response_data, indent=2)
-print(json_text)
-
 parsed_data = json.loads(json_text)
 print(parsed_data["status_code"])
-```
+~~~
 
-Python dictionaries and lists can be converted to JSON and parsed back.
+- json.dumps(): Python object to JSON string.
+- json.loads(): JSON string to Python object.
+- json.dump() and json.load(): write/read through file objects.
 
-## 3. Handle exceptions
+## 3. Exceptions
 
-An exception represents an error or unusual condition during execution.
+An exception signals an error or unusual condition.
 
-```python
+~~~python
 raw_value = "42"
-
 try:
     number = int(raw_value)
-    print(number)
 except ValueError:
-    print("Please provide a valid integer.")
-```
+    print("Please enter a valid integer.")
+else:
+    print(number)
+~~~
 
-Handle errors you can reasonably anticipate. Do not hide every error with a broad empty except block.
+Handle errors you can anticipate. Do not hide every problem with a broad empty except block.
 
 ## 4. HTTP request and response
 
 An HTTP client sends a request to a server. The server returns a response.
 
-Important concepts:
-- Method: the intended operation, such as GET or POST.
-- URL: the target resource.
-- Headers: metadata about the request or response.
-- Body: optional data sent or returned.
-- Status code: a numeric result such as 200, 404, or 500.
+| Part | Meaning |
+|---|---|
+| Method | Operation, e.g. GET or POST |
+| URL | Target resource |
+| Headers | Request/response metadata |
+| Body | Optional data sent or returned |
+| Status code | Numeric result, e.g. 200, 404, 500 |
 
-Read the [MDN HTTP overview](https://developer.mozilla.org/en-US/docs/Web/HTTP/Overview) before writing API tests.
+A 2xx status generally indicates success; 4xx indicates a client-side issue; 5xx indicates a server-side issue. A status code alone does not prove the business result is correct.
 
-## 5. Optional first request with Requests
+## 5. Make a practice API request
 
-After installing the project requirements, you can make a GET request to a service intended for API practice. Network access may be restricted by your environment.
-
-```python
+~~~python
 import requests
 
 response = requests.get("https://httpbin.org/get", timeout=10)
-
 print(response.status_code)
+print(response.headers.get("content-type"))
 print(response.json())
-```
+~~~
 
-A timeout prevents the client from waiting indefinitely. In real projects, also consider connection errors, authentication, rate limits, and data privacy.
+Network access may be blocked in some environments. A timeout prevents waiting indefinitely. Never commit real passwords or API keys to source control.
 
-## Practice
+## 6. Guided practice
 
-1. Write a short text file and read it back.
-2. Convert a Python dictionary to JSON and parse it back.
-3. Try converting valid and invalid strings to integers; handle ValueError.
-4. Explain the difference between a request method, status code, header, and body.
-5. If your network allows it, call the practice endpoint and record the status code and response keys.
+Open [json_utils.py](https://github.com/maggiec87/ai-testing-evaluation-lab/blob/main/01-python-fundamentals/week-05/json_utils.py) and run:
 
-## Completion gate
+~~~bash
+python 01-python-fundamentals/week-05/json_utils.py
+~~~
 
-You can read/write a file, parse JSON, handle a known input error, and explain the main parts of an HTTP exchange.
+Inspect save_json(), load_json(), and to_int_or_none(). Notice that expected conversion errors are handled, while missing-file and malformed-JSON errors remain visible to the caller.
 
-## References
+## 7. Independent exercises
 
-- [Python Tutorial — Input and Output](https://docs.python.org/3/tutorial/inputoutput.html)
-- [Python Tutorial — Errors and Exceptions](https://docs.python.org/3/tutorial/errors.html)
-- [MDN HTTP Overview](https://developer.mozilla.org/en-US/docs/Web/HTTP/Overview)
+Create 01-python-fundamentals/week-05/my_data_tools.py.
+
+1. Save a dictionary to a JSON file.
+2. Load the file and return a dictionary.
+3. Convert valid and invalid strings to integers safely.
+4. Read status_code from an API-like dictionary.
+5. Test missing files, malformed JSON, missing keys, and valid JSON.
+6. If network access permits, call the practice endpoint and record status, content type, and response keys.
+
+**Stretch:** validate that an API-like dictionary contains status_code and success, and report a clear error when a field is missing.
+
+## 8. Automated verification
+
+~~~bash
+python -m pytest 01-python-fundamentals/week-05 -v
+~~~
+
+The tests use pytest's tmp_path fixture to create temporary files in an isolated directory.
+
+## 9. Self-check
+
+1. Difference between json.dumps() and json.loads()?
+2. What can int("hello") raise?
+3. Why should a network request have a timeout?
+4. Difference between status code and response body?
+5. Why should API keys not be committed to GitHub?
+
+<details><summary>Check your answers</summary>
+
+1. dumps serializes Python values to JSON text; loads parses JSON text.
+2. ValueError.
+3. To avoid waiting indefinitely.
+4. Status code summarizes the HTTP result; body contains response data or details.
+5. Public repositories can expose committed secrets; use environment variables or a secret manager.
+
+</details>
+
+## Week 5 completion gate
+
+- [ ] Read and write a UTF-8 text file.
+- [ ] Convert a dictionary to JSON and parse it back.
+- [ ] Handle a known conversion error.
+- [ ] Explain method, URL, headers, body, and status code.
+- [ ] Make or explain a GET request with a timeout.
+- [ ] Pass tests and explain missing-file and invalid-JSON cases.
+
+**Commit evidence:** your data utility script, sample JSON without secrets, tests, and a failure-case explanation.
+
+## Official references
+- [Python — Input and Output](https://docs.python.org/3/tutorial/inputoutput.html)
+- [Python — Errors and Exceptions](https://docs.python.org/3/tutorial/errors.html)
+- [Python json module](https://docs.python.org/3/library/json.html)
+- [MDN — HTTP Overview](https://developer.mozilla.org/en-US/docs/Web/HTTP/Overview)
 - [Requests Documentation](https://requests.readthedocs.io/en/latest/)
