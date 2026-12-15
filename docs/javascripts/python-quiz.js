@@ -10,10 +10,22 @@
 
       if (!button || !feedback || questions.length === 0) return;
 
+      const showNextStep = (message) => {
+        feedback.textContent = message;
+        if (quiz.dataset.nextUrl && quiz.dataset.nextLabel) {
+          const link = document.createElement("a");
+          link.href = quiz.dataset.nextUrl;
+          link.textContent = quiz.dataset.nextLabel;
+          link.className = "quiz-next";
+          feedback.append(" ");
+          feedback.appendChild(link);
+        }
+      };
+
       try {
         if (window.localStorage.getItem(storageKey) === "true") {
           quiz.classList.add("is-passed");
-          feedback.textContent = "Already passed in this browser. You can review the quiz again.";
+          showNextStep("Already passed in this browser. You can review the quiz again.");
         }
       } catch (error) {
         // The quiz remains usable when browser storage is unavailable.
@@ -47,7 +59,7 @@
 
         if (score >= passScore) {
           quiz.classList.add("is-passed");
-          feedback.textContent = "Passed: " + score + "/" + questions.length + ". Week " + week + " checkpoint complete.";
+          showNextStep("Passed: " + score + "/" + questions.length + ". Week " + week + " checkpoint complete.");
           try {
             window.localStorage.setItem(storageKey, "true");
           } catch (error) {
