@@ -133,6 +133,48 @@ Read the parametrized inputs and expected results. Explain why each case belongs
 
 </details>
 
+<section class="python-quiz" data-week="4" data-pass-score="4">
+<h3>Checkpoint quiz — automatic grading</h3>
+<p>Answer all five questions. You need at least 4 correct answers to pass. Your pass status is saved in this browser only.</p>
+<div class="quiz-question" data-answer="a" data-correct-text="Correct" data-incorrect-text="Review this answer">
+<p>1. Where is a parameter written?</p>
+<label class="quiz-option"><input type="radio" name="python-w4-en-q1" value="a"> In the function definition</label>
+<label class="quiz-option"><input type="radio" name="python-w4-en-q1" value="b"> Only in the function output</label>
+<label class="quiz-option"><input type="radio" name="python-w4-en-q1" value="c"> In a comment</label>
+<p class="quiz-result" aria-live="polite"></p>
+</div>
+<div class="quiz-question" data-answer="b" data-correct-text="Correct" data-incorrect-text="Review this answer">
+<p>2. What does return do?</p>
+<label class="quiz-option"><input type="radio" name="python-w4-en-q2" value="a"> Displays text only</label>
+<label class="quiz-option"><input type="radio" name="python-w4-en-q2" value="b"> Sends a result back to the caller</label>
+<label class="quiz-option"><input type="radio" name="python-w4-en-q2" value="c"> Imports another file</label>
+<p class="quiz-result" aria-live="polite"></p>
+</div>
+<div class="quiz-question" data-answer="a" data-correct-text="Correct" data-incorrect-text="Review this answer">
+<p>3. Why is returning a value useful in tests?</p>
+<label class="quiz-option"><input type="radio" name="python-w4-en-q3" value="a"> The result can be asserted and reused</label>
+<label class="quiz-option"><input type="radio" name="python-w4-en-q3" value="b"> It always makes code faster</label>
+<label class="quiz-option"><input type="radio" name="python-w4-en-q3" value="c"> It prevents all exceptions</label>
+<p class="quiz-result" aria-live="polite"></p>
+</div>
+<div class="quiz-question" data-answer="a" data-correct-text="Correct" data-incorrect-text="Review this answer">
+<p>4. What is a Python module?</p>
+<label class="quiz-option"><input type="radio" name="python-w4-en-q4" value="a"> A Python file that can be imported</label>
+<label class="quiz-option"><input type="radio" name="python-w4-en-q4" value="b"> A variable type</label>
+<label class="quiz-option"><input type="radio" name="python-w4-en-q4" value="c"> A loop keyword</label>
+<p class="quiz-result" aria-live="polite"></p>
+</div>
+<div class="quiz-question" data-answer="b" data-correct-text="Correct" data-incorrect-text="Review this answer">
+<p>5. When is a default parameter value used?</p>
+<label class="quiz-option"><input type="radio" name="python-w4-en-q5" value="a"> Whenever the function is imported</label>
+<label class="quiz-option"><input type="radio" name="python-w4-en-q5" value="b"> When the caller omits that argument</label>
+<label class="quiz-option"><input type="radio" name="python-w4-en-q5" value="c"> Only when the value is zero</label>
+<p class="quiz-result" aria-live="polite"></p>
+</div>
+<button type="button" class="quiz-check">Check answers</button>
+<p class="quiz-feedback" aria-live="polite"></p>
+</section>
+
 ## Week 4 completion gate
 
 - [ ] Define and call functions with parameters.
