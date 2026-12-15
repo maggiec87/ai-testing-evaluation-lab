@@ -30,6 +30,12 @@
           if (isCorrect) score += 1;
           question.classList.toggle("is-correct", isCorrect);
           question.classList.toggle("is-incorrect", Boolean(selected && !isCorrect));
+          const result = question.querySelector(".quiz-result");
+          if (result) {
+            result.textContent = selected
+              ? (isCorrect ? question.dataset.correctText : question.dataset.incorrectText)
+              : "";
+          }
         });
 
         if (answered < questions.length) {
