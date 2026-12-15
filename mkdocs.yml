@@ -41,6 +41,7 @@ plugins:
           nav_translations:
             Home: 首页
             Start Here: 开始学习
+            Progress: 学习进度
             Study Guide: 学习指南
             Learning Roadmap: 学习路线
             Resources: 权威学习资源
@@ -82,10 +83,12 @@ plugins:
 extra_javascript:
   - javascripts/python-quiz.js
   - javascripts/course-notes.js
+  - javascripts/course-checkpoints.js
 
 extra_css:
   - stylesheets/extra.css
   - stylesheets/course-notes.css
+  - stylesheets/course-checkpoints.css
 
 markdown_extensions:
   - admonition
@@ -107,6 +110,7 @@ nav:
   - Home: index.md
   - Start Here:
       - Study Guide: study-guide.md
+      - Progress: progress.md
       - Learning Roadmap: learning-roadmap.md
       - Resources: resources.md
   - Python:
