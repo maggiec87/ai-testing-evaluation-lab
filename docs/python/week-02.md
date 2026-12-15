@@ -1,82 +1,146 @@
-# Week 2 — Conditions and Loops
+# Week 2 — Conditions, Boolean Logic, and Loops
 
-## Learning goals
+**Time:** six sessions × about two hours. **Prerequisite:** Week 1.
 
-- Make a program choose different actions with if/elif/else.
-- Compare values using comparison operators.
-- Repeat work with for and while loops.
-- Validate user input without crashing.
+## Outcomes
+Write conditional branches, combine Boolean expressions, repeat operations with loops, and test boundary conditions.
 
-## 1. Conditions
+## Study plan
 
-A condition is an expression that evaluates to True or False.
+| Session | Theory | Practice evidence |
+|---|---|---|
+| 1 | Comparisons and Boolean values | Predict True/False |
+| 2 | if / elif / else | Classify numbers |
+| 3 | and / or / not | Validate two conditions |
+| 4 | for and range | Process status codes |
+| 5 | while and counters | Simulate limited retries |
+| 6 | Boundaries and review | Pass pytest suite |
 
-```python
+## 1. Comparisons
+
+Comparison operators are ==, !=, >, <, >=, and <=. They return True or False.
+
+~~~python
+http_status = 200
+print(http_status == 200)
+print(http_status >= 400)
+~~~
+
+Do not confuse = (assignment) with == (comparison).
+
+## 2. Decisions with if / elif / else
+
+~~~python
 temperature = 28
-
 if temperature >= 30:
-    print("Hot")
+    result = "hot"
 elif temperature >= 20:
-    print("Comfortable")
+    result = "comfortable"
 else:
-    print("Cool")
-```
+    result = "cool"
+print(result)
+~~~
 
-Python uses indentation to define the code inside each branch. Keep indentation consistent.
+Python uses indentation to define each block. The first true condition is selected.
 
-Common comparison operators: ==, !=, >, <, >=, <=. Use == to compare values; a single = assigns a value.
+## 3. Boolean logic
 
-## 2. Boolean logic
+- and: both conditions must be true.
+- or: at least one condition must be true.
+- not: reverses a Boolean value.
 
-Use and, or, and not to combine conditions.
+~~~python
+name = "Router-A"
+is_authenticated = True
+can_save = name != "" and is_authenticated
+print(can_save)
+~~~
 
-```python
-username = "tester"
-password_is_valid = True
+## 4. for loops
 
-if username != "" and password_is_valid:
-    print("Login accepted")
-else:
-    print("Login rejected")
-```
+A for loop processes each item in a sequence.
 
-## 3. for loops
+~~~python
+status_codes = [200, 404, 503]
+for code in status_codes:
+    print(code)
+~~~
 
-Use a for loop to process each item in a sequence.
+range(1, 4) produces 1, 2, and 3. The stop value is excluded.
 
-```python
-statuses = [200, 404, 500]
+## 5. while loops
 
-for status in statuses:
-    print("HTTP status:", status)
-```
+A while loop continues while its condition is true.
 
-## 4. while loops
+~~~python
+attempt = 1
+while attempt <= 3:
+    print(f"Attempt {attempt}")
+    attempt += 1
+~~~
 
-Use while when repetition continues as long as a condition is true.
+Update the state used by the condition. Otherwise, the loop may never stop.
 
-```python
-attempts = 0
+## 6. Guided practice
 
-while attempts < 3:
-    print("Attempt:", attempts + 1)
-    attempts += 1
-```
+Open [conditions.py](https://github.com/maggiec87/ai-testing-evaluation-lab/blob/main/01-python-fundamentals/week-02/conditions.py) and run:
 
-Make sure the condition can eventually become false. Otherwise, the loop may never stop.
+~~~bash
+python 01-python-fundamentals/week-02/conditions.py
+~~~
 
-## Practice
+Trace classify_http_status() for 200, 404, 503, and 302. Explain why make_attempt_labels(3) creates three labels.
 
-1. Ask the user to enter an integer. Print whether it is positive, negative, or zero.
-2. Print all numbers from 1 to 10 using a for loop.
-3. Loop through a list of HTTP status codes and classify 2xx, 4xx, and 5xx responses.
-4. Simulate three login attempts with a counter.
-5. Add tests for zero, a positive number, and a negative number to your own solution.
+## 7. Independent exercises
 
-## Completion gate
+Create 01-python-fundamentals/week-02/my_conditions.py.
 
-You can explain the difference between assignment and comparison, predict which branch runs, and write a loop that terminates correctly.
+1. Return positive, negative, or zero for a number.
+2. Classify HTTP status codes: success (200–299), client error (400–499), server error (500–599), or other.
+3. Loop through a list and print each code with its category.
+4. Simulate three login attempts and stop after the third.
+5. Test values just below, at, and just above each important boundary.
 
-## Reference
+**Stretch:** count successful responses without using count().
 
-[Python Tutorial — More Control Flow Tools](https://docs.python.org/3/tutorial/controlflow.html)
+## 8. Automated verification
+
+~~~bash
+python -m pytest 01-python-fundamentals/week-02 -v
+~~~
+
+The tests use parametrization to check many inputs. Study boundaries 199/200/299/300, 399/400/499/500/599/600.
+
+## 9. Self-check
+
+1. Difference between = and ==?
+2. When does else run?
+3. What does and require?
+4. Why can a while loop become infinite?
+5. Does range(1, 4) include 4?
+
+<details><summary>Check your answers</summary>
+
+1. Assignment vs comparison.
+2. When preceding conditions are false.
+3. Both expressions must be true.
+4. The condition never becomes false, often because state is not updated.
+5. No; it produces 1, 2, 3.
+
+</details>
+
+## Week 2 completion gate
+
+- [ ] Use comparison and Boolean operators.
+- [ ] Write if/elif/else decisions.
+- [ ] Write for and terminating while loops.
+- [ ] Classify HTTP status codes by range.
+- [ ] Explain and test boundary values.
+- [ ] Pass Week 2 tests and explain two parametrized cases.
+
+**Commit evidence:** your script, tests, and a note explaining one boundary bug you prevented.
+
+## Official references
+- [Python — More Control Flow Tools](https://docs.python.org/3/tutorial/controlflow.html)
+- [Python — range()](https://docs.python.org/3/library/functions.html#func-range)
+- [pytest — Parametrizing Tests](https://docs.pytest.org/en/stable/how-to/parametrize.html)
