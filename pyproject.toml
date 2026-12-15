@@ -1,0 +1,11 @@
+[project]
+name = "ai-testing-evaluation-lab"
+version = "0.1.0"
+description = "A hands-on learning and portfolio lab for software testing and AI evaluation."
+requires-python = ">=3.12"
+dependencies = []
+
+[tool.pytest.ini_options]
+testpaths = ["01-python-fundamentals", "02-software-testing", "03-api-automation", "04-web-automation", "05-llm-evaluation", "06-rag-evaluation", "07-agent-evaluation", "projects"]
+python_files = ["test_*.py"]
+addopts = "-ra"
