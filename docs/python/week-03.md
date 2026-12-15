@@ -1,91 +1,144 @@
 # Week 3 — Strings and Collections
 
-## Learning goals
+**Time:** six sessions × about two hours. **Prerequisite:** Weeks 1–2.
 
-- Work with strings and common string operations.
-- Store multiple values in lists.
-- Store key/value pairs in dictionaries.
-- Remove duplicates with sets.
-- Choose a data structure based on the task.
+## Outcomes
+Process text, store sequences, represent structured records, remove duplicates, and summarize test results.
+
+## Study plan
+
+| Session | Theory | Practice evidence |
+|---|---|---|
+| 1 | String indexing, slicing, methods | Normalize a device name |
+| 2 | Lists and list methods | Process test results |
+| 3 | Dictionaries and key/value pairs | Model an API response |
+| 4 | Sets and uniqueness | Find unique status codes |
+| 5 | Select suitable data structures | Summarize test results |
+| 6 | Empty and duplicate data | Pass pytest suite |
 
 ## 1. Strings
 
-Strings represent text. They support indexing, slicing, and useful methods.
+Strings represent text. Common methods include strip(), lower(), upper(), replace(), and split().
 
-```python
-device_name = "  Router-A  "
-
-clean_name = device_name.strip()
-print(clean_name)
+~~~python
+raw_name = "  Router-A  "
+clean_name = raw_name.strip()
 print(clean_name.lower())
 print(len(clean_name))
-```
+~~~
 
-Useful operations include strip(), lower(), upper(), replace(), startswith(), and split().
+Strings are immutable: methods return a new string rather than changing the original.
 
 ## 2. Lists
 
-A list is an ordered, changeable collection.
+Lists are ordered and mutable. They can contain duplicate values.
 
-```python
-status_codes = [200, 201, 404]
-
-status_codes.append(500)
-
+~~~python
+status_codes = [200, 404, 200]
+status_codes.append(503)
 for code in status_codes:
     print(code)
-```
+~~~
 
-Lists are useful when order matters or when you need to add, remove, or update items.
+Useful operations include indexing, slicing, append(), remove(), len(), and iteration.
 
 ## 3. Dictionaries
 
-A dictionary stores values under keys.
+Dictionaries map keys to values. They are useful for structured records and JSON-like data.
 
-```python
-response = {
+~~~python
+api_response = {
     "status_code": 200,
-    "content_type": "application/json",
     "success": True,
+    "message": "OK",
 }
+print(api_response["status_code"])
+~~~
 
-print(response["status_code"])
-```
-
-Dictionaries are useful for structured records such as API responses.
+Accessing a missing key with square brackets raises KeyError.
 
 ## 4. Sets
 
-A set stores unique values and does not preserve a meaningful positional order.
+Sets contain unique values. They are useful for membership checks and removing duplicates, but do not represent a meaningful positional order.
 
-```python
-observed_codes = [200, 200, 404, 500, 404]
-unique_codes = set(observed_codes)
-
+~~~python
+codes = [200, 200, 404, 503, 404]
+unique_codes = set(codes)
 print(unique_codes)
-```
+~~~
 
-## 5. Choose the right structure
+If order matters, use a list-based approach or dict.fromkeys().
 
-| Structure | Main property | Example use |
+## 5. Choose a structure
+
+| Structure | Key property | Testing example |
 |---|---|---|
 | String | Text | Device name |
-| List | Ordered collection | Test execution sequence |
+| List | Ordered, mutable | Test results |
 | Dictionary | Key/value mapping | API response |
-| Set | Unique values | Unique status codes |
+| Set | Unique items | Unique error codes |
 
-## Practice
+## 6. Guided practice
 
-1. Clean a device name by removing leading and trailing spaces.
-2. Store five HTTP status codes in a list and print each one.
-3. Create a dictionary representing an API response.
-4. Convert a list with duplicate values into a set.
-5. Write a function that counts how many status codes are in the 4xx range.
+Open [collections_practice.py](https://github.com/maggiec87/ai-testing-evaluation-lab/blob/main/01-python-fundamentals/week-03/collections_practice.py) and run:
 
-## Completion gate
+~~~bash
+python 01-python-fundamentals/week-03/collections_practice.py
+~~~
 
-Given a small data-processing problem, you can choose a suitable collection and explain why it fits.
+Predict the unique codes and category counts for [200, 200, 404, 503, 201] before running it.
 
-## Reference
+## 7. Independent exercises
 
-[Python Tutorial — Data Structures](https://docs.python.org/3/tutorial/datastructures.html)
+Create 01-python-fundamentals/week-03/my_collections.py.
+
+1. Trim spaces and lowercase a device name.
+2. Store five HTTP codes in a list and print them.
+3. Build a dictionary for an API response.
+4. Return unique status codes while preserving first-seen order.
+5. Count success, client-error, server-error, and other responses.
+6. Test empty lists and duplicates.
+
+**Stretch:** given a list of response dictionaries, extract all status codes into a new list.
+
+## 8. Automated verification
+
+~~~bash
+python -m pytest 01-python-fundamentals/week-03 -v
+~~~
+
+Review tests for empty input, duplicates, and ordering.
+
+## 9. Self-check
+
+1. Are strings mutable?
+2. Which structure maps status_code to a value?
+3. Which structure stores unique values?
+4. Why can a set be unsuitable when order matters?
+5. What happens when a dictionary key is missing?
+
+<details><summary>Check your answers</summary>
+
+1. No, strings are immutable.
+2. A dictionary.
+3. A set.
+4. A set does not represent a positional sequence.
+5. Square-bracket access raises KeyError.
+
+</details>
+
+## Week 3 completion gate
+
+- [ ] Clean and inspect strings.
+- [ ] Add and iterate through lists.
+- [ ] Create and read dictionaries.
+- [ ] Explain when sets are useful.
+- [ ] Summarize a list of HTTP status codes.
+- [ ] Pass tests and explain the empty-list test.
+
+**Commit evidence:** your script and a note explaining your data-structure choices.
+
+## Official references
+- [Python — Data Structures](https://docs.python.org/3/tutorial/datastructures.html)
+- [Python — Text Sequence Type](https://docs.python.org/3/library/stdtypes.html#text-sequence-type-str)
+- [Python — Mapping Types](https://docs.python.org/3/library/stdtypes.html#mapping-types-dict)
