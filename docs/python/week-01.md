@@ -135,38 +135,38 @@ The guided tests verify that functions store and format values correctly. Read t
 
 </details>
 
-<section class="python-quiz" data-week="1" data-pass-score="4">
+<section class="python-quiz" data-week="1" data-pass-score="4" data-next-url="../week-02/" data-next-label="Continue to Week 2" data-already-message="This checkpoint is already passed in this browser." data-complete-message="Passed: {score}/{total}. Week {week} checkpoint complete.">
 <h3>Checkpoint quiz — automatic grading</h3>
 <p>Answer all five questions. You need at least 4 correct answers to pass. Your pass status is saved in this browser only.</p>
-<div class="quiz-question" data-answer="b" data-correct-text="Correct" data-incorrect-text="Review this answer">
+<div class="quiz-question" data-answer="b" data-correct-text="Correct" data-incorrect-text="Incorrect. Correct answer">
 <p>1. Which data type represents text in Python?</p>
 <label class="quiz-option"><input type="radio" name="python-w1-en-q1" value="a"> int</label>
 <label class="quiz-option"><input type="radio" name="python-w1-en-q1" value="b"> str</label>
 <label class="quiz-option"><input type="radio" name="python-w1-en-q1" value="c"> bool</label>
 <p class="quiz-result" aria-live="polite"></p>
 </div>
-<div class="quiz-question" data-answer="a" data-correct-text="Correct" data-incorrect-text="Review this answer">
+<div class="quiz-question" data-answer="a" data-correct-text="Correct" data-incorrect-text="Incorrect. Correct answer">
 <p>2. What is the type of the value 12?</p>
 <label class="quiz-option"><input type="radio" name="python-w1-en-q2" value="a"> int</label>
 <label class="quiz-option"><input type="radio" name="python-w1-en-q2" value="b"> str</label>
 <label class="quiz-option"><input type="radio" name="python-w1-en-q2" value="c"> float</label>
 <p class="quiz-result" aria-live="polite"></p>
 </div>
-<div class="quiz-question" data-answer="a" data-correct-text="Correct" data-incorrect-text="Review this answer">
+<div class="quiz-question" data-answer="a" data-correct-text="Correct" data-incorrect-text="Incorrect. Correct answer">
 <p>3. Which symbol assigns a value to a variable?</p>
 <label class="quiz-option"><input type="radio" name="python-w1-en-q3" value="a"> =</label>
 <label class="quiz-option"><input type="radio" name="python-w1-en-q3" value="b"> ==</label>
 <label class="quiz-option"><input type="radio" name="python-w1-en-q3" value="c"> !=</label>
 <p class="quiz-result" aria-live="polite"></p>
 </div>
-<div class="quiz-question" data-answer="a" data-correct-text="Correct" data-incorrect-text="Review this answer">
+<div class="quiz-question" data-answer="a" data-correct-text="Correct" data-incorrect-text="Incorrect. Correct answer">
 <p>4. Which syntax inserts a variable into a formatted string?</p>
 <label class="quiz-option"><input type="radio" name="python-w1-en-q4" value="a"> f&quot;Hello {name}&quot;</label>
 <label class="quiz-option"><input type="radio" name="python-w1-en-q4" value="b"> &quot;Hello&quot; + name</label>
 <label class="quiz-option"><input type="radio" name="python-w1-en-q4" value="c"> print(name)</label>
 <p class="quiz-result" aria-live="polite"></p>
 </div>
-<div class="quiz-question" data-answer="b" data-correct-text="Correct" data-incorrect-text="Review this answer">
+<div class="quiz-question" data-answer="b" data-correct-text="Correct" data-incorrect-text="Incorrect. Correct answer">
 <p>5. What is the main purpose of a virtual environment?</p>
 <label class="quiz-option"><input type="radio" name="python-w1-en-q5" value="a"> To make Python run faster</label>
 <label class="quiz-option"><input type="radio" name="python-w1-en-q5" value="b"> To isolate project dependencies</label>
