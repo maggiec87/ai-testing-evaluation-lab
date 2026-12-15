@@ -46,4 +46,4 @@
 - [ISTQB Glossary](https://glossary.istqb.org/)
 - [OWASP Web Security Testing Guide](https://owasp.org/www-project-web-security-testing-guide/)
 
-[继续学习测试设计](test-design.zh.md) · [继续学习缺陷报告](bug-reporting.zh.md)
+[继续学习测试设计](test-design.md) · [继续学习缺陷报告](bug-reporting.md)
