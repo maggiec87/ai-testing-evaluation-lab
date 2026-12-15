@@ -1,5 +1,7 @@
 # AI Testing & Evaluation Lab
 
+[**Open the learning website**](https://maggiec87.github.io/ai-testing-evaluation-lab/) · [GitHub repository](https://github.com/maggiec87/ai-testing-evaluation-lab)
+
 A hands-on learning and portfolio repository focused on software testing, test automation, and the evaluation of AI applications.
 
 **Learning approach:** learn the testing fundamentals first, then apply them to APIs, web applications, LLMs, RAG systems, and AI agents.
