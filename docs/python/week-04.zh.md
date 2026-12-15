@@ -134,6 +134,48 @@ python -m pytest 01-python-fundamentals/week-04 -v
 
 </details>
 
+<section class="python-quiz" data-week="4" data-pass-score="4">
+<h3>阶段测验 — 自动评分</h3>
+<p>请完成全部 5 道题，答对至少 4 题即可通关。通关状态仅保存在当前浏览器中。</p>
+<div class="quiz-question" data-answer="a" data-correct-text="回答正确" data-incorrect-text="再检查一下">
+<p>1. 函数的形参写在哪里？</p>
+<label class="quiz-option"><input type="radio" name="python-w4-zh-q1" value="a"> 函数定义中</label>
+<label class="quiz-option"><input type="radio" name="python-w4-zh-q1" value="b"> 只在函数输出中</label>
+<label class="quiz-option"><input type="radio" name="python-w4-zh-q1" value="c"> 注释中</label>
+<p class="quiz-result" aria-live="polite"></p>
+</div>
+<div class="quiz-question" data-answer="b" data-correct-text="回答正确" data-incorrect-text="再检查一下">
+<p>2. return 的作用是什么？</p>
+<label class="quiz-option"><input type="radio" name="python-w4-zh-q2" value="a"> 只显示文本</label>
+<label class="quiz-option"><input type="radio" name="python-w4-zh-q2" value="b"> 将结果返回给调用者</label>
+<label class="quiz-option"><input type="radio" name="python-w4-zh-q2" value="c"> 导入另一个文件</label>
+<p class="quiz-result" aria-live="polite"></p>
+</div>
+<div class="quiz-question" data-answer="a" data-correct-text="回答正确" data-incorrect-text="再检查一下">
+<p>3. 为什么返回值便于测试？</p>
+<label class="quiz-option"><input type="radio" name="python-w4-zh-q3" value="a"> 可以对结果断言并重复使用</label>
+<label class="quiz-option"><input type="radio" name="python-w4-zh-q3" value="b"> 一定能让代码更快</label>
+<label class="quiz-option"><input type="radio" name="python-w4-zh-q3" value="c"> 可以阻止所有异常</label>
+<p class="quiz-result" aria-live="polite"></p>
+</div>
+<div class="quiz-question" data-answer="a" data-correct-text="回答正确" data-incorrect-text="再检查一下">
+<p>4. 什么是 Python 模块？</p>
+<label class="quiz-option"><input type="radio" name="python-w4-zh-q4" value="a"> 一个可以被导入的 Python 文件</label>
+<label class="quiz-option"><input type="radio" name="python-w4-zh-q4" value="b"> 一种变量类型</label>
+<label class="quiz-option"><input type="radio" name="python-w4-zh-q4" value="c"> 一个循环关键字</label>
+<p class="quiz-result" aria-live="polite"></p>
+</div>
+<div class="quiz-question" data-answer="b" data-correct-text="回答正确" data-incorrect-text="再检查一下">
+<p>5. 什么时候会使用默认参数值？</p>
+<label class="quiz-option"><input type="radio" name="python-w4-zh-q5" value="a"> 每次导入函数时</label>
+<label class="quiz-option"><input type="radio" name="python-w4-zh-q5" value="b"> 调用者省略该参数时</label>
+<label class="quiz-option"><input type="radio" name="python-w4-zh-q5" value="c"> 只有参数值为零时</label>
+<p class="quiz-result" aria-live="polite"></p>
+</div>
+<button type="button" class="quiz-check">检查答案</button>
+<p class="quiz-feedback" aria-live="polite"></p>
+</section>
+
 ## 第 4 周通关标准
 
 - [ ] 定义并调用带参数的函数。
