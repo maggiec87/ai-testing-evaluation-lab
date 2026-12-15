@@ -53,7 +53,9 @@
         });
 
         if (answered < questions.length) {
-          feedback.textContent = "Please answer all " + questions.length + " questions. Answered: " + answered + ".";
+          feedback.textContent = (quiz.dataset.incompleteMessage || "Please answer all questions. Answered: {answered}/{total}.")
+            .replace("{answered}", String(answered))
+            .replace("{total}", String(questions.length));
           return;
         }
 
@@ -71,7 +73,10 @@
           }
         } else {
           quiz.classList.remove("is-passed");
-          feedback.textContent = "Not passed yet: " + score + "/" + questions.length + ". Review the lesson and try again. You need " + passScore + " correct answers.";
+          feedback.textContent = (quiz.dataset.failMessage || "Not passed: {score}/{total}. You need {required} correct answers. Review and try again.")
+            .replace("{score}", String(score))
+            .replace("{total}", String(questions.length))
+            .replace("{required}", String(passScore));
           try {
             window.localStorage.removeItem(storageKey);
           } catch (error) {
