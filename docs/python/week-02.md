@@ -129,7 +129,7 @@ The tests use parametrization to check many inputs. Study boundaries 199/200/299
 
 </details>
 
-<section class="python-quiz" data-week="2" data-pass-score="4" data-next-url="../week-03/" data-next-label="Continue to Week 3" data-already-message="This checkpoint is already passed in this browser." data-complete-message="Passed: {score}/{total}. Week {week} checkpoint complete.">
+<section class="python-quiz" data-week="2" data-pass-score="4" data-incomplete-message="Please answer all {total} questions. Answered: {answered}." data-fail-message="Not passed: {score}/{total}. You need {required} correct answers. Review and try again." data-next-url="../week-03/" data-next-label="Continue to Week 3" data-already-message="This checkpoint is already passed in this browser." data-complete-message="Passed: {score}/{total}. Week {week} checkpoint complete.">
 <h3>Checkpoint quiz — automatic grading</h3>
 <p>Answer all five questions. You need at least 4 correct answers to pass. Your pass status is saved in this browser only.</p>
 <div class="quiz-question" data-answer="b" data-correct-text="Correct" data-incorrect-text="Incorrect. Correct answer">
