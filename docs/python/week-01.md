@@ -1,101 +1,154 @@
 # Week 1 — Python Setup and First Programs
 
-## Learning goals
+**Time:** six sessions, about two hours each. **Prerequisite:** none.
 
-By the end of this week, you should be able to:
+## Outcomes
+Check Python installation, run a script, explain variables and basic types, use print and f-strings, and run pytest.
 
-- Confirm that Python runs on your computer.
-- Understand variables and basic data types.
-- Use `print()` and simple expressions.
-- Run a Python file from the terminal.
+## Study plan
 
-## 1. Check your Python installation
+| Session | Theory | Practice evidence |
+|---|---|---|
+| 1 | Python, interpreter, terminal, files | Record Python version |
+| 2 | Variables and assignment | Create three variables |
+| 3 | Strings, integers, floats, booleans | Print values and types |
+| 4 | print, expressions, f-strings | Format a learning log |
+| 5 | Run scripts and read errors | Modify and rerun a script |
+| 6 | pytest and review | Pass the checkpoint |
 
-Open the VS Code terminal or Windows PowerShell and run:
+## 1. Set up Python
 
-```bash
+Install Python 3.12 and VS Code. In the VS Code terminal or Windows PowerShell:
+
+~~~powershell
 python --version
-```
-
-The target version for this learning project is Python 3.12.
-
-## 2. Understand a variable
-
-A variable gives a value a name so that the program can use it later.
-
-```python
-learner_name = "Maggie"
-study_hours_per_day = 2
-target_role = "AI Testing & Evaluation"
-```
-
-In this example:
-
-- `learner_name` stores text (a string).
-- `study_hours_per_day` stores a whole number (an integer).
-- `target_role` also stores text (a string).
-
-## 3. Display values
-
-The `print()` function displays information in the terminal.
-
-```python
-learner_name = "Maggie"
-study_hours_per_day = 2
-
-print("Learner:", learner_name)
-print("Study hours:", study_hours_per_day)
-```
-
-Try changing the values and running the program again.
-
-## 4. Run the repository exercise
-
-The starter exercise is in [hello.py](https://github.com/maggiec87/ai-testing-evaluation-lab/blob/main/01-python-fundamentals/week-01/hello.py).
-
-From the repository root, run:
-
-```bash
-python 01-python-fundamentals/week-01/hello.py
-```
-
-Expected output:
-
-```text
-Learning log
-Learner: Maggie
-Study hours per day: 2
-Target role: AI Testing & Evaluation
-```
-
-## 5. Run the first automated test
-
-Install the project dependencies:
-
-```bash
+python -m pip --version
+python -m venv .venv
+.venv\Scripts\Activate.ps1
 python -m pip install -r requirements.txt
-```
+~~~
 
-Then run:
+On macOS/Linux, activate the environment with: source .venv/bin/activate.
 
-```bash
+A virtual environment isolates this project's packages from other Python projects. If Windows does not recognize python, try py --version and check that Python is on PATH.
+
+## 2. Run a Python file
+
+A Python script is a text file ending in .py. The interpreter executes its instructions. From the repository root:
+
+~~~bash
+python path/to/file.py
+~~~
+
+## 3. Variables and assignment
+
+A variable is a name that refers to a value. The equals sign in an assignment stores a value; it does not mean mathematical equality.
+
+~~~python
+learner_name = "Maggie"
+study_hours = 2
+target_role = "AI Testing & Evaluation"
+~~~
+
+Use descriptive names in snake_case.
+
+## 4. Four beginner data types
+
+| Type | Meaning | Example |
+|---|---|---|
+| str | Text | "Router-A" |
+| int | Whole number | 2 |
+| float | Decimal number | 1.5 |
+| bool | True/false | True |
+
+~~~python
+device_name = "Router-A"
+port_count = 8
+firmware_version = 1.2
+is_online = True
+
+print(type(device_name))
+print(type(port_count))
+print(type(firmware_version))
+print(type(is_online))
+~~~
+
+Text needs quotation marks. "2" is a string; 2 is an integer.
+
+## 5. Display and format values
+
+~~~python
+name = "Maggie"
+hours = 2
+print("Learner:", name)
+print(f"{name} plans to study {hours} hours per day.")
+~~~
+
+An f-string inserts an expression inside braces.
+
+## 6. Guided practice
+
+Open [learning_log.py](https://github.com/maggiec87/ai-testing-evaluation-lab/blob/main/01-python-fundamentals/week-01/learning_log.py) and run:
+
+~~~bash
+python 01-python-fundamentals/week-01/learning_log.py
+~~~
+
+Change the name, study hours, and target role. Run it again. Explain what build_learning_log() and format_learning_log() return.
+
+## 7. Independent exercises
+
+Create 01-python-fundamentals/week-01/my_first_program.py.
+
+1. Create variables for a device model, Ethernet port count, firmware version, and online state.
+2. Print each value and its type.
+3. Add learning_goal and display it with an f-string.
+4. Change one value and predict the output before running the script.
+5. Remove a quotation mark intentionally, run the file, record the error, then fix it.
+
+**Stretch:** calculate total study minutes for six days using variables and arithmetic.
+
+## 8. Automated verification
+
+~~~bash
+python -m pytest 01-python-fundamentals/week-01 -v
 python -m pytest
-```
+~~~
 
-The test checks that the script runs and prints the expected learning-log content.
+The guided tests verify that functions store and format values correctly. Read the assertions: a passing test proves only the behavior that the test checks.
 
-## Practice tasks
+## 9. Self-check
 
-1. Change the learner name to your preferred display name.
-2. Change the daily study hours to a different number.
-3. Add a variable named `learning_goal` and print it.
-4. Identify which variables contain strings and which contain integers.
-5. Explain what would happen if the quotation marks around a text value were removed.
+1. What is a variable?
+2. What is the type of "8"? What is the type of 8?
+3. What does print() do?
+4. What is an f-string?
+5. Why use a virtual environment?
 
-## Completion checklist
+<details><summary>Check your answers</summary>
 
-- [ ] I can check my Python version.
-- [ ] I can run a Python file from the terminal.
-- [ ] I can explain what a variable is.
-- [ ] I can distinguish a string from an integer.
-- [ ] I can run the starter pytest test.
+1. A name that refers to a value.
+2. "8" is str; 8 is int.
+3. It displays values in the terminal.
+4. A formatted string that evaluates expressions inside braces.
+5. It isolates project dependencies.
+
+</details>
+
+## Week 1 completion gate
+
+- [ ] Confirm Python 3.12 and pip are available.
+- [ ] Activate the project virtual environment.
+- [ ] Create and run a .py file from the terminal.
+- [ ] Explain str, int, float, and bool.
+- [ ] Use variables, arithmetic, print, and an f-string.
+- [ ] Complete the independent exercise without copying the guided file.
+- [ ] Run Week 1 tests and explain two assertions.
+
+**Commit evidence:** your script, one error you encountered and fixed, and the test-run result.
+
+## Official references
+- [Python Tutorial — Introduction](https://docs.python.org/3/tutorial/introduction.html)
+- [Python Tutorial — Interpreter](https://docs.python.org/3/tutorial/interpreter.html)
+- [VS Code — Python Tutorial](https://code.visualstudio.com/docs/python/python-tutorial)
+- [pytest — Get Started](https://docs.pytest.org/en/stable/getting-started.html)
