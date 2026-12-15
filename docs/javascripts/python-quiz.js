@@ -25,7 +25,7 @@
       try {
         if (window.localStorage.getItem(storageKey) === "true") {
           quiz.classList.add("is-passed");
-          showNextStep("Already passed in this browser. You can review the quiz again.");
+          showNextStep(quiz.dataset.alreadyMessage || "Already passed in this browser.");
         }
       } catch (error) {
         // The quiz remains usable when browser storage is unavailable.
@@ -59,7 +59,11 @@
 
         if (score >= passScore) {
           quiz.classList.add("is-passed");
-          showNextStep("Passed: " + score + "/" + questions.length + ". Week " + week + " checkpoint complete.");
+          const message = (quiz.dataset.completeMessage || "Passed: {score}/{total}. Week {week} complete.")
+            .replace("{score}", String(score))
+            .replace("{total}", String(questions.length))
+            .replace("{week}", week);
+          showNextStep(message);
           try {
             window.localStorage.setItem(storageKey, "true");
           } catch (error) {
