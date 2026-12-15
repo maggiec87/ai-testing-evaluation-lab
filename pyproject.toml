@@ -6,6 +6,6 @@ requires-python = ">=3.12"
 dependencies = []
 
 [tool.pytest.ini_options]
-testpaths = ["01-python-fundamentals", "02-software-testing", "03-api-automation", "04-web-automation", "05-llm-evaluation", "06-rag-evaluation", "07-agent-evaluation", "projects"]
+testpaths = ["01-python-fundamentals", "02-software-testing", "03-api-automation", "04-web-automation", "05-llm-evaluation", "06-rag-evaluation", "07-agent-evaluation", "projects", "course_labs"]
 python_files = ["test_*.py"]
 addopts = "-ra"
