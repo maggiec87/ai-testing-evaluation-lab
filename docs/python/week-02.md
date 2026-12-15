@@ -129,6 +129,48 @@ The tests use parametrization to check many inputs. Study boundaries 199/200/299
 
 </details>
 
+<section class="python-quiz" data-week="2" data-pass-score="4">
+<h3>Checkpoint quiz — automatic grading</h3>
+<p>Answer all five questions. You need at least 4 correct answers to pass. Your pass status is saved in this browser only.</p>
+<div class="quiz-question" data-answer="b" data-correct-text="Correct" data-incorrect-text="Review this answer">
+<p>1. Which operator checks whether two values are equal?</p>
+<label class="quiz-option"><input type="radio" name="python-w2-en-q1" value="a"> =</label>
+<label class="quiz-option"><input type="radio" name="python-w2-en-q1" value="b"> ==</label>
+<label class="quiz-option"><input type="radio" name="python-w2-en-q1" value="c"> and</label>
+<p class="quiz-result" aria-live="polite"></p>
+</div>
+<div class="quiz-question" data-answer="b" data-correct-text="Correct" data-incorrect-text="Review this answer">
+<p>2. What must be true for an and expression to be true?</p>
+<label class="quiz-option"><input type="radio" name="python-w2-en-q2" value="a"> At least one condition</label>
+<label class="quiz-option"><input type="radio" name="python-w2-en-q2" value="b"> Both conditions</label>
+<label class="quiz-option"><input type="radio" name="python-w2-en-q2" value="c"> Neither condition</label>
+<p class="quiz-result" aria-live="polite"></p>
+</div>
+<div class="quiz-question" data-answer="b" data-correct-text="Correct" data-incorrect-text="Review this answer">
+<p>3. What values are produced by range(1, 4)?</p>
+<label class="quiz-option"><input type="radio" name="python-w2-en-q3" value="a"> 1, 2, 3, 4</label>
+<label class="quiz-option"><input type="radio" name="python-w2-en-q3" value="b"> 1, 2, 3</label>
+<label class="quiz-option"><input type="radio" name="python-w2-en-q3" value="c"> 0, 1, 2, 3</label>
+<p class="quiz-result" aria-live="polite"></p>
+</div>
+<div class="quiz-question" data-answer="a" data-correct-text="Correct" data-incorrect-text="Review this answer">
+<p>4. When can a while loop become infinite?</p>
+<label class="quiz-option"><input type="radio" name="python-w2-en-q4" value="a"> When its condition never becomes false</label>
+<label class="quiz-option"><input type="radio" name="python-w2-en-q4" value="b"> When it uses a list</label>
+<label class="quiz-option"><input type="radio" name="python-w2-en-q4" value="c"> When it prints a value</label>
+<p class="quiz-result" aria-live="polite"></p>
+</div>
+<div class="quiz-question" data-answer="b" data-correct-text="Correct" data-incorrect-text="Review this answer">
+<p>5. How is HTTP status 404 classified in this course?</p>
+<label class="quiz-option"><input type="radio" name="python-w2-en-q5" value="a"> Success</label>
+<label class="quiz-option"><input type="radio" name="python-w2-en-q5" value="b"> Client error</label>
+<label class="quiz-option"><input type="radio" name="python-w2-en-q5" value="c"> Server error</label>
+<p class="quiz-result" aria-live="polite"></p>
+</div>
+<button type="button" class="quiz-check">Check answers</button>
+<p class="quiz-feedback" aria-live="polite"></p>
+</section>
+
 ## Week 2 completion gate
 
 - [ ] Use comparison and Boolean operators.
