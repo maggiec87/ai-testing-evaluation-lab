@@ -1,0 +1,46 @@
+.course-notes {
+  margin-top: 2rem;
+  padding: 1.25rem;
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: .6rem;
+  background: var(--md-code-bg-color);
+}
+.course-notes h2 { margin-top: 0; }
+.course-notes-input {
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 12rem;
+  padding: .8rem;
+  color: var(--md-default-fg-color);
+  background: var(--md-default-bg-color);
+  border: 1px solid var(--md-default-fg-color--lighter);
+  border-radius: .35rem;
+  font: inherit;
+  resize: vertical;
+}
+.course-notes-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .55rem;
+  margin-top: .75rem;
+}
+.course-notes-actions button {
+  padding: .45rem .8rem;
+  border: 1px solid var(--md-primary-fg-color);
+  border-radius: .3rem;
+  color: var(--md-primary-fg-color);
+  background: transparent;
+  cursor: pointer;
+  font: inherit;
+}
+.course-notes-actions button:hover {
+  color: white;
+  background: var(--md-primary-fg-color);
+}
+.course-notes-status {
+  flex-basis: 100%;
+  min-height: 1.3em;
+  color: var(--md-default-fg-color--light);
+  font-size: .8rem;
+}
