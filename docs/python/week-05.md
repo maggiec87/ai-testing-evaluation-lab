@@ -144,6 +144,48 @@ The tests use pytest's tmp_path fixture to create temporary files in an isolated
 
 </details>
 
+<section class="python-quiz" data-week="5" data-pass-score="4">
+<h3>Checkpoint quiz — automatic grading</h3>
+<p>Answer all five questions. You need at least 4 correct answers to pass. Your pass status is saved in this browser only.</p>
+<div class="quiz-question" data-answer="b" data-correct-text="Correct" data-incorrect-text="Review this answer">
+<p>1. What does json.dumps() do?</p>
+<label class="quiz-option"><input type="radio" name="python-w5-en-q1" value="a"> Parses JSON text</label>
+<label class="quiz-option"><input type="radio" name="python-w5-en-q1" value="b"> Converts Python data to JSON text</label>
+<label class="quiz-option"><input type="radio" name="python-w5-en-q1" value="c"> Deletes a JSON file</label>
+<p class="quiz-result" aria-live="polite"></p>
+</div>
+<div class="quiz-question" data-answer="a" data-correct-text="Correct" data-incorrect-text="Review this answer">
+<p>2. What does json.loads() do?</p>
+<label class="quiz-option"><input type="radio" name="python-w5-en-q2" value="a"> Parses JSON text into Python data</label>
+<label class="quiz-option"><input type="radio" name="python-w5-en-q2" value="b"> Writes a file</label>
+<label class="quiz-option"><input type="radio" name="python-w5-en-q2" value="c"> Sends an HTTP request</label>
+<p class="quiz-result" aria-live="polite"></p>
+</div>
+<div class="quiz-question" data-answer="b" data-correct-text="Correct" data-incorrect-text="Review this answer">
+<p>3. Which exception can int('hello') raise?</p>
+<label class="quiz-option"><input type="radio" name="python-w5-en-q3" value="a"> KeyError</label>
+<label class="quiz-option"><input type="radio" name="python-w5-en-q3" value="b"> ValueError</label>
+<label class="quiz-option"><input type="radio" name="python-w5-en-q3" value="c"> TimeoutError</label>
+<p class="quiz-result" aria-live="polite"></p>
+</div>
+<div class="quiz-question" data-answer="a" data-correct-text="Correct" data-incorrect-text="Review this answer">
+<p>4. Why set a timeout on an HTTP request?</p>
+<label class="quiz-option"><input type="radio" name="python-w5-en-q4" value="a"> To prevent waiting indefinitely</label>
+<label class="quiz-option"><input type="radio" name="python-w5-en-q4" value="b"> To change the status code</label>
+<label class="quiz-option"><input type="radio" name="python-w5-en-q4" value="c"> To encrypt the response</label>
+<p class="quiz-result" aria-live="polite"></p>
+</div>
+<div class="quiz-question" data-answer="b" data-correct-text="Correct" data-incorrect-text="Review this answer">
+<p>5. What does an HTTP response body usually contain?</p>
+<label class="quiz-option"><input type="radio" name="python-w5-en-q5" value="a"> The numeric status only</label>
+<label class="quiz-option"><input type="radio" name="python-w5-en-q5" value="b"> Response data or details</label>
+<label class="quiz-option"><input type="radio" name="python-w5-en-q5" value="c"> The request method</label>
+<p class="quiz-result" aria-live="polite"></p>
+</div>
+<button type="button" class="quiz-check">Check answers</button>
+<p class="quiz-feedback" aria-live="polite"></p>
+</section>
+
 ## Week 5 completion gate
 
 - [ ] Read and write a UTF-8 text file.
