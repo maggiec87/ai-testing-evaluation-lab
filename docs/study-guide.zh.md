@@ -59,4 +59,4 @@ AI 可以帮助解释错误、比较方案和检查测试设计，但不能代�
 4. 遇到了什么失败，从中学到了什么？
 5. 进入下一阶段前还需要复习什么？
 
-[查看 24 周学习路线](learning-roadmap.zh.md) · [查看权威学习资源](resources.zh.md)
+[查看 24 周学习路线](learning-roadmap.md) · [查看权威学习资源](resources.md)
