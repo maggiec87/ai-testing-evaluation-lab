@@ -23,6 +23,37 @@ theme:
 
 plugins:
   - search
+  - i18n:
+      docs_structure: suffix
+      fallback_to_default: true
+      reconfigure_material: true
+      reconfigure_search: true
+      languages:
+        - locale: en
+          default: true
+          name: English
+          build: true
+        - locale: zh
+          name: 简体中文
+          build: true
+          nav_translations:
+            Home: 首页
+            Start Here: 开始学习
+            Study Guide: 学习指南
+            Learning Roadmap: 学习路线
+            Resources: 权威学习资源
+            Python: Python 基础
+            Overview: 课程概览
+            Week 1: 第 1 周
+            Week 2: 第 2 周
+            Week 3: 第 3 周
+            Week 4: 第 4 周
+            Week 5: 第 5 周
+            Software Testing: 软件测试
+            Test Design: 测试设计
+            Bug Reporting: 缺陷报告
+            Portfolio: 项目作品集
+            Project Briefs: 项目要求
 
 markdown_extensions:
   - admonition
@@ -34,6 +65,8 @@ markdown_extensions:
         - name: mermaid
           class: mermaid
           format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tasklist:
+      custom_checkbox: true
   - tables
   - toc:
       permalink: true
