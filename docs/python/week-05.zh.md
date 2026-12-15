@@ -145,6 +145,48 @@ python -m pytest 01-python-fundamentals/week-05 -v
 
 </details>
 
+<section class="python-quiz" data-week="5" data-pass-score="4">
+<h3>阶段测验 — 自动评分</h3>
+<p>请完成全部 5 道题，答对至少 4 题即可通关。通关状态仅保存在当前浏览器中。</p>
+<div class="quiz-question" data-answer="b" data-correct-text="回答正确" data-incorrect-text="再检查一下">
+<p>1. json.dumps() 的作用是什么？</p>
+<label class="quiz-option"><input type="radio" name="python-w5-zh-q1" value="a"> 解析 JSON 文本</label>
+<label class="quiz-option"><input type="radio" name="python-w5-zh-q1" value="b"> 将 Python 数据转换为 JSON 文本</label>
+<label class="quiz-option"><input type="radio" name="python-w5-zh-q1" value="c"> 删除 JSON 文件</label>
+<p class="quiz-result" aria-live="polite"></p>
+</div>
+<div class="quiz-question" data-answer="a" data-correct-text="回答正确" data-incorrect-text="再检查一下">
+<p>2. json.loads() 的作用是什么？</p>
+<label class="quiz-option"><input type="radio" name="python-w5-zh-q2" value="a"> 将 JSON 文本解析为 Python 数据</label>
+<label class="quiz-option"><input type="radio" name="python-w5-zh-q2" value="b"> 写入文件</label>
+<label class="quiz-option"><input type="radio" name="python-w5-zh-q2" value="c"> 发送 HTTP 请求</label>
+<p class="quiz-result" aria-live="polite"></p>
+</div>
+<div class="quiz-question" data-answer="b" data-correct-text="回答正确" data-incorrect-text="再检查一下">
+<p>3. int('hello') 可能引发哪种异常？</p>
+<label class="quiz-option"><input type="radio" name="python-w5-zh-q3" value="a"> KeyError</label>
+<label class="quiz-option"><input type="radio" name="python-w5-zh-q3" value="b"> ValueError</label>
+<label class="quiz-option"><input type="radio" name="python-w5-zh-q3" value="c"> TimeoutError</label>
+<p class="quiz-result" aria-live="polite"></p>
+</div>
+<div class="quiz-question" data-answer="a" data-correct-text="回答正确" data-incorrect-text="再检查一下">
+<p>4. 为什么 HTTP 请求要设置 timeout？</p>
+<label class="quiz-option"><input type="radio" name="python-w5-zh-q4" value="a"> 避免无限等待</label>
+<label class="quiz-option"><input type="radio" name="python-w5-zh-q4" value="b"> 修改状态码</label>
+<label class="quiz-option"><input type="radio" name="python-w5-zh-q4" value="c"> 加密响应</label>
+<p class="quiz-result" aria-live="polite"></p>
+</div>
+<div class="quiz-question" data-answer="b" data-correct-text="回答正确" data-incorrect-text="再检查一下">
+<p>5. HTTP 响应 Body 通常包含什么？</p>
+<label class="quiz-option"><input type="radio" name="python-w5-zh-q5" value="a"> 只有数字状态码</label>
+<label class="quiz-option"><input type="radio" name="python-w5-zh-q5" value="b"> 响应数据或详细信息</label>
+<label class="quiz-option"><input type="radio" name="python-w5-zh-q5" value="c"> 请求方法</label>
+<p class="quiz-result" aria-live="polite"></p>
+</div>
+<button type="button" class="quiz-check">检查答案</button>
+<p class="quiz-feedback" aria-live="polite"></p>
+</section>
+
 ## 第 5 周通关标准
 
 - [ ] 读写 UTF-8 文本文件。
