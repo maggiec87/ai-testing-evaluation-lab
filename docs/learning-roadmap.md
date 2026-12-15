@@ -8,11 +8,11 @@
 
 | Week | Topics | Deliverable |
 |---|---|---|
-| 1 | Setup, variables, types, input/output | Small Python scripts |
-| 2 | Conditions and loops | Input validation exercises |
-| 3 | Lists, dictionaries, strings, sets | Data-processing exercises |
-| 4 | Functions, modules, imports | Reusable utility functions |
-| 5 | Files, JSON, exceptions, HTTP basics, Git | JSON reader and simple API request |
+| 1 | [Setup, variables, types, input/output](python/week-01.md) | Small Python scripts |
+| 2 | [Conditions and loops](python/week-02.md) | Input validation exercises |
+| 3 | [Lists, dictionaries, strings, sets](python/week-03.md) | Data-processing exercises |
+| 4 | [Functions, modules, imports](python/week-04.md) | Reusable utility functions |
+| 5 | [Files, JSON, exceptions, HTTP basics, Git](python/week-05.md) | JSON reader and simple API request |
 
 **Checkpoint:** explain and modify your own beginner-level Python code; use functions, collections, files, and exceptions in a small exercise.
 
@@ -20,9 +20,9 @@
 
 | Week | Topics | Deliverable |
 |---|---|---|
-| 6 | QA vs testing, test levels, test types, SDLC/STLC | Test strategy notes |
-| 7 | Test design, equivalence partitioning, boundary values, decision tables | Test cases for a sample feature |
-| 8 | Defect reports, severity/priority, SQL basics, API concepts | Bug reports and SQL exercises |
+| 6 | [QA vs testing, test levels, test types, SDLC/STLC](testing/week-06.md) | Test strategy notes |
+| 7 | [Test design, equivalence partitioning, boundary values, decision tables](testing/week-07.md) | Test cases for a sample feature |
+| 8 | [Defect reports, severity/priority, SQL basics, API concepts](testing/week-08.md) | Bug reports and SQL exercises |
 
 **Checkpoint:** write test cases with preconditions, steps, expected results, and evidence. Explain why each test is valuable.
 
@@ -32,10 +32,10 @@ Course materials: [Testing overview](testing/index.md), [Test design](testing/te
 
 | Week | Topics | Deliverable |
 |---|---|---|
-| 9 | pytest, assertions, fixtures, parametrization | Structured pytest suite |
-| 10 | HTTP methods, status codes, headers, JSON, requests | API test collection |
-| 11 | Playwright basics and browser assertions | Browser smoke tests |
-| 12 | Page Object Model, test data, CI with GitHub Actions | Automated test workflow |
+| 9 | [pytest, assertions, fixtures, parametrization](automation/week-09.md) | Structured pytest suite |
+| 10 | [HTTP methods, status codes, headers, JSON, requests](automation/week-10.md) | API test collection |
+| 11 | [Playwright basics and browser assertions](automation/week-11.md) | Browser smoke tests |
+| 12 | [Page Object Model, test data, CI with GitHub Actions](automation/week-12.md) | Automated test workflow |
 
 **Checkpoint:** run a small automated suite locally and in GitHub Actions; demonstrate that a deliberately failing test is detected.
 
@@ -43,10 +43,10 @@ Course materials: [Testing overview](testing/index.md), [Test design](testing/te
 
 | Week | Topics | Deliverable |
 |---|---|---|
-| 13 | LLM basics, prompts, tokens, context, common failure modes | LLM testing notes |
-| 14 | Evaluation datasets, reference answers, rubrics, human review | Versioned evaluation dataset |
-| 15 | Relevance, correctness, faithfulness, hallucination, consistency | Metric definitions and baseline |
-| 16 | Safety, refusal behavior, robustness, latency, cost | First LLM evaluation report |
+| 13 | [LLM basics, prompts, tokens, context, common failure modes](llm-evaluation/week-13.md) | LLM testing notes |
+| 14 | [Evaluation datasets, reference answers, rubrics, human review](llm-evaluation/week-14.md) | Versioned evaluation dataset |
+| 15 | [Relevance, correctness, faithfulness, hallucination, consistency](llm-evaluation/week-15.md) | Metric definitions and baseline |
+| 16 | [Safety, refusal behavior, robustness, latency, cost](llm-evaluation/week-16.md) | First LLM evaluation report |
 
 **Checkpoint:** evaluate the same dataset consistently, preserve raw outputs, and explain metric limitations and judge-model risks.
 
@@ -54,11 +54,11 @@ Course materials: [Testing overview](testing/index.md), [Test design](testing/te
 
 | Week | Topics | Deliverable |
 |---|---|---|
-| 17 | RAG pipeline and failure points | RAG test plan |
-| 18 | Retrieval metrics: precision@k, recall@k, MRR | Retrieval evaluation script |
-| 19 | Groundedness, answer relevance, citations, no-answer behavior | RAG evaluation report |
-| 20 | Agent workflows, tool calling, state, retries, handoffs | Agent test scenarios |
-| 21 | Task completion, tool correctness, safety, resilience | Agent evaluation report |
+| 17 | [RAG pipeline and failure points](rag-agent/week-17.md) | RAG test plan |
+| 18 | [Retrieval metrics: precision@k, recall@k, MRR](rag-agent/week-18.md) | Retrieval evaluation script |
+| 19 | [Groundedness, answer relevance, citations, no-answer behavior](rag-agent/week-19.md) | RAG evaluation report |
+| 20 | [Agent workflows, tool calling, state, retries, handoffs](rag-agent/week-20.md) | Agent test scenarios |
+| 21 | [Task completion, tool correctness, safety, resilience](rag-agent/week-21.md) | Agent evaluation report |
 
 **Checkpoint:** identify whether a failure comes from retrieval, generation, orchestration, or a tool. Support the diagnosis with traces and test evidence.
 
@@ -66,9 +66,9 @@ Course materials: [Testing overview](testing/index.md), [Test design](testing/te
 
 | Week | Topics | Deliverable |
 |---|---|---|
-| 22 | Polish API automation project | Reproducible project README and test report |
-| 23 | Polish LLM/RAG evaluation project | Dataset, metrics, results, limitations |
-| 24 | Resume, interview practice, applications | Portfolio overview and interview notes |
+| 22 | [Polish API automation project](portfolio/week-22.md) | Reproducible project README and test report |
+| 23 | [Polish LLM/RAG evaluation project](portfolio/week-23.md) | Dataset, metrics, results, limitations |
+| 24 | [Resume, interview practice, applications](portfolio/week-24.md) | Portfolio overview and interview notes |
 
 ## Portfolio projects
 
