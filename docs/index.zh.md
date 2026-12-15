@@ -6,9 +6,9 @@
 
 ## 从这里开始
 
-- [学习指南](study-guide.zh.md)：了解学习方法、每日安排和通关要求。
-- [24 周学习路线](learning-roadmap.zh.md)：从 Python 基础逐步进入 LLM、RAG 和 Agent 评估。
-- [权威学习资源](resources.zh.md)：官方文档、测试标准和 AI 安全参考资料。
+- [学习指南](study-guide.md)：了解学习方法、每日安排和通关要求。
+- [24 周学习路线](learning-roadmap.md)：从 Python 基础逐步进入 LLM、RAG 和 Agent 评估。
+- [权威学习资源](resources.md)：官方文档、测试标准和 AI 安全参考资料。
 
 ## 学习路线
 
@@ -42,7 +42,7 @@
 3. **RAG 评估工作台**：检索指标、答案依据和引用检查。
 4. **Agent 评估**：任务完成率、工具调用正确性和异常恢复。
 
-[查看项目要求](projects/index.zh.md)
+[查看项目要求](projects/index.md)
 
 ## 代码仓库
 
