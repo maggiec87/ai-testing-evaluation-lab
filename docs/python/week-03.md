@@ -127,6 +127,48 @@ Review tests for empty input, duplicates, and ordering.
 
 </details>
 
+<section class="python-quiz" data-week="3" data-pass-score="4">
+<h3>Checkpoint quiz — automatic grading</h3>
+<p>Answer all five questions. You need at least 4 correct answers to pass. Your pass status is saved in this browser only.</p>
+<div class="quiz-question" data-answer="a" data-correct-text="Correct" data-incorrect-text="Review this answer">
+<p>1. What does strip() commonly do to a string?</p>
+<label class="quiz-option"><input type="radio" name="python-w3-en-q1" value="a"> Removes surrounding whitespace</label>
+<label class="quiz-option"><input type="radio" name="python-w3-en-q1" value="b"> Sorts its characters</label>
+<label class="quiz-option"><input type="radio" name="python-w3-en-q1" value="c"> Converts it to an integer</label>
+<p class="quiz-result" aria-live="polite"></p>
+</div>
+<div class="quiz-question" data-answer="b" data-correct-text="Correct" data-incorrect-text="Review this answer">
+<p>2. Which collection is ordered and allows duplicate values?</p>
+<label class="quiz-option"><input type="radio" name="python-w3-en-q2" value="a"> set</label>
+<label class="quiz-option"><input type="radio" name="python-w3-en-q2" value="b"> list</label>
+<label class="quiz-option"><input type="radio" name="python-w3-en-q2" value="c"> dict keys only</label>
+<p class="quiz-result" aria-live="polite"></p>
+</div>
+<div class="quiz-question" data-answer="a" data-correct-text="Correct" data-incorrect-text="Review this answer">
+<p>3. Which structure stores key/value pairs?</p>
+<label class="quiz-option"><input type="radio" name="python-w3-en-q3" value="a"> Dictionary</label>
+<label class="quiz-option"><input type="radio" name="python-w3-en-q3" value="b"> String</label>
+<label class="quiz-option"><input type="radio" name="python-w3-en-q3" value="c"> Set</label>
+<p class="quiz-result" aria-live="polite"></p>
+</div>
+<div class="quiz-question" data-answer="b" data-correct-text="Correct" data-incorrect-text="Review this answer">
+<p>4. What is a set mainly useful for?</p>
+<label class="quiz-option"><input type="radio" name="python-w3-en-q4" value="a"> Keeping duplicates</label>
+<label class="quiz-option"><input type="radio" name="python-w3-en-q4" value="b"> Storing unique values</label>
+<label class="quiz-option"><input type="radio" name="python-w3-en-q4" value="c"> Preserving positional order</label>
+<p class="quiz-result" aria-live="polite"></p>
+</div>
+<div class="quiz-question" data-answer="a" data-correct-text="Correct" data-incorrect-text="Review this answer">
+<p>5. What usually happens when square brackets access a missing dictionary key?</p>
+<label class="quiz-option"><input type="radio" name="python-w3-en-q5" value="a"> KeyError</label>
+<label class="quiz-option"><input type="radio" name="python-w3-en-q5" value="b"> ValueError</label>
+<label class="quiz-option"><input type="radio" name="python-w3-en-q5" value="c"> The key is created automatically</label>
+<p class="quiz-result" aria-live="polite"></p>
+</div>
+<button type="button" class="quiz-check">Check answers</button>
+<p class="quiz-feedback" aria-live="polite"></p>
+</section>
+
 ## Week 3 completion gate
 
 - [ ] Clean and inspect strings.
