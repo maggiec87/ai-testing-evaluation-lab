@@ -1,7 +1,7 @@
 (() => {
   const STORAGE_PREFIX = "ai-testing-evaluation-lab:notes:";
   const getWeek = () => {
-    const match = window.location.pathname.match(/week-(\\d{2})/);
+    const match = window.location.pathname.match(/week-(\d{2})/);
     return match ? `week-${match[1]}` : null;
   };
   const isChinese = () => window.location.pathname.startsWith("/zh/");
@@ -59,8 +59,8 @@
     panel.querySelector(".course-notes-export").addEventListener("click", () => {
       const content = input.value.trim();
       if (!content) { status.textContent = labels.empty; return; }
-      const heading = `# ${week} notes\\n\\n`;
-      const blob = new Blob([heading + content + "\\n"], {type:"text/markdown;charset=utf-8"});
+      const heading = `# ${week} notes\n\n`;
+      const blob = new Blob([heading + content + "\n"], {type:"text/markdown;charset=utf-8"});
       const url = URL.createObjectURL(blob);
       const link = document.createElement("a");
       link.href = url;
