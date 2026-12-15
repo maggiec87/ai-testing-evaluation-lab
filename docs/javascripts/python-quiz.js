@@ -1,0 +1,66 @@
+(() => {
+  const initPythonQuizzes = () => {
+    document.querySelectorAll(".python-quiz").forEach((quiz) => {
+      const week = quiz.dataset.week;
+      const passScore = Number(quiz.dataset.passScore || 4);
+      const questions = Array.from(quiz.querySelectorAll(".quiz-question"));
+      const button = quiz.querySelector(".quiz-check");
+      const feedback = quiz.querySelector(".quiz-feedback");
+      const storageKey = "ai-testing-lab-python-week-" + week + "-passed";
+
+      if (!button || !feedback || questions.length === 0) return;
+
+      try {
+        if (window.localStorage.getItem(storageKey) === "true") {
+          quiz.classList.add("is-passed");
+          feedback.textContent = "Already passed in this browser. You can review the quiz again.";
+        }
+      } catch (error) {
+        // The quiz remains usable when browser storage is unavailable.
+      }
+
+      button.addEventListener("click", () => {
+        let answered = 0;
+        let score = 0;
+
+        questions.forEach((question) => {
+          const selected = question.querySelector('input[type="radio"]:checked');
+          const isCorrect = Boolean(selected && selected.value === question.dataset.answer);
+          if (selected) answered += 1;
+          if (isCorrect) score += 1;
+          question.classList.toggle("is-correct", isCorrect);
+          question.classList.toggle("is-incorrect", Boolean(selected && !isCorrect));
+        });
+
+        if (answered < questions.length) {
+          feedback.textContent = "Please answer all " + questions.length + " questions. Answered: " + answered + ".";
+          return;
+        }
+
+        if (score >= passScore) {
+          quiz.classList.add("is-passed");
+          feedback.textContent = "Passed: " + score + "/" + questions.length + ". Week " + week + " checkpoint complete.";
+          try {
+            window.localStorage.setItem(storageKey, "true");
+          } catch (error) {
+            // Passing still counts for this page view if storage is unavailable.
+          }
+        } else {
+          quiz.classList.remove("is-passed");
+          feedback.textContent = "Not passed yet: " + score + "/" + questions.length + ". Review the lesson and try again. You need " + passScore + " correct answers.";
+          try {
+            window.localStorage.removeItem(storageKey);
+          } catch (error) {
+            // Ignore unavailable browser storage.
+          }
+        }
+      });
+    });
+  };
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", initPythonQuizzes);
+  } else {
+    initPythonQuizzes();
+  }
+})();
