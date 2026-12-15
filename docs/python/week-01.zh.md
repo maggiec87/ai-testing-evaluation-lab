@@ -138,6 +138,48 @@ python -m pytest
 
 </details>
 
+<section class="python-quiz" data-week="1" data-pass-score="4">
+<h3>阶段测验 — 自动评分</h3>
+<p>请完成全部 5 道题，答对至少 4 题即可通关。通关状态仅保存在当前浏览器中。</p>
+<div class="quiz-question" data-answer="b" data-correct-text="回答正确" data-incorrect-text="再检查一下">
+<p>1. Python 中哪种数据类型用于表示文本？</p>
+<label class="quiz-option"><input type="radio" name="python-w1-zh-q1" value="a"> int（整数）</label>
+<label class="quiz-option"><input type="radio" name="python-w1-zh-q1" value="b"> str（字符串）</label>
+<label class="quiz-option"><input type="radio" name="python-w1-zh-q1" value="c"> bool（布尔值）</label>
+<p class="quiz-result" aria-live="polite"></p>
+</div>
+<div class="quiz-question" data-answer="a" data-correct-text="回答正确" data-incorrect-text="再检查一下">
+<p>2. 数值 12 的类型是什么？</p>
+<label class="quiz-option"><input type="radio" name="python-w1-zh-q2" value="a"> int（整数）</label>
+<label class="quiz-option"><input type="radio" name="python-w1-zh-q2" value="b"> str（字符串）</label>
+<label class="quiz-option"><input type="radio" name="python-w1-zh-q2" value="c"> float（浮点数）</label>
+<p class="quiz-result" aria-live="polite"></p>
+</div>
+<div class="quiz-question" data-answer="a" data-correct-text="回答正确" data-incorrect-text="再检查一下">
+<p>3. 哪个符号用于给变量赋值？</p>
+<label class="quiz-option"><input type="radio" name="python-w1-zh-q3" value="a"> =</label>
+<label class="quiz-option"><input type="radio" name="python-w1-zh-q3" value="b"> ==</label>
+<label class="quiz-option"><input type="radio" name="python-w1-zh-q3" value="c"> !=</label>
+<p class="quiz-result" aria-live="polite"></p>
+</div>
+<div class="quiz-question" data-answer="a" data-correct-text="回答正确" data-incorrect-text="再检查一下">
+<p>4. 哪种写法可以在格式化字符串中插入变量？</p>
+<label class="quiz-option"><input type="radio" name="python-w1-zh-q4" value="a"> f&quot;Hello {name}&quot;</label>
+<label class="quiz-option"><input type="radio" name="python-w1-zh-q4" value="b"> &quot;Hello&quot; + name</label>
+<label class="quiz-option"><input type="radio" name="python-w1-zh-q4" value="c"> print(name)</label>
+<p class="quiz-result" aria-live="polite"></p>
+</div>
+<div class="quiz-question" data-answer="b" data-correct-text="回答正确" data-incorrect-text="再检查一下">
+<p>5. 虚拟环境的主要作用是什么？</p>
+<label class="quiz-option"><input type="radio" name="python-w1-zh-q5" value="a"> 让 Python 运行更快</label>
+<label class="quiz-option"><input type="radio" name="python-w1-zh-q5" value="b"> 隔离项目依赖</label>
+<label class="quiz-option"><input type="radio" name="python-w1-zh-q5" value="c"> 替代 Python 解释器</label>
+<p class="quiz-result" aria-live="polite"></p>
+</div>
+<button type="button" class="quiz-check">检查答案</button>
+<p class="quiz-feedback" aria-live="polite"></p>
+</section>
+
 ## 第 1 周通关标准
 
 - [ ] 确认 Python 3.12 和 pip 可以使用。
