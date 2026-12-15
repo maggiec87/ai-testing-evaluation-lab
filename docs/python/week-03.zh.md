@@ -128,6 +128,48 @@ python -m pytest 01-python-fundamentals/week-03 -v
 
 </details>
 
+<section class="python-quiz" data-week="3" data-pass-score="4">
+<h3>阶段测验 — 自动评分</h3>
+<p>请完成全部 5 道题，答对至少 4 题即可通关。通关状态仅保存在当前浏览器中。</p>
+<div class="quiz-question" data-answer="a" data-correct-text="回答正确" data-incorrect-text="再检查一下">
+<p>1. strip() 通常对字符串做什么处理？</p>
+<label class="quiz-option"><input type="radio" name="python-w3-zh-q1" value="a"> 去除首尾空白字符</label>
+<label class="quiz-option"><input type="radio" name="python-w3-zh-q1" value="b"> 对字符排序</label>
+<label class="quiz-option"><input type="radio" name="python-w3-zh-q1" value="c"> 转换成整数</label>
+<p class="quiz-result" aria-live="polite"></p>
+</div>
+<div class="quiz-question" data-answer="b" data-correct-text="回答正确" data-incorrect-text="再检查一下">
+<p>2. 哪种集合有顺序且允许重复元素？</p>
+<label class="quiz-option"><input type="radio" name="python-w3-zh-q2" value="a"> set（集合）</label>
+<label class="quiz-option"><input type="radio" name="python-w3-zh-q2" value="b"> list（列表）</label>
+<label class="quiz-option"><input type="radio" name="python-w3-zh-q2" value="c"> 仅字典键</label>
+<p class="quiz-result" aria-live="polite"></p>
+</div>
+<div class="quiz-question" data-answer="a" data-correct-text="回答正确" data-incorrect-text="再检查一下">
+<p>3. 哪种数据结构保存键值对？</p>
+<label class="quiz-option"><input type="radio" name="python-w3-zh-q3" value="a"> 字典</label>
+<label class="quiz-option"><input type="radio" name="python-w3-zh-q3" value="b"> 字符串</label>
+<label class="quiz-option"><input type="radio" name="python-w3-zh-q3" value="c"> 集合</label>
+<p class="quiz-result" aria-live="polite"></p>
+</div>
+<div class="quiz-question" data-answer="b" data-correct-text="回答正确" data-incorrect-text="再检查一下">
+<p>4. set（集合）的主要用途是什么？</p>
+<label class="quiz-option"><input type="radio" name="python-w3-zh-q4" value="a"> 保留重复值</label>
+<label class="quiz-option"><input type="radio" name="python-w3-zh-q4" value="b"> 保存唯一值</label>
+<label class="quiz-option"><input type="radio" name="python-w3-zh-q4" value="c"> 保持位置顺序</label>
+<p class="quiz-result" aria-live="polite"></p>
+</div>
+<div class="quiz-question" data-answer="a" data-correct-text="回答正确" data-incorrect-text="再检查一下">
+<p>5. 使用方括号访问不存在的字典键通常会发生什么？</p>
+<label class="quiz-option"><input type="radio" name="python-w3-zh-q5" value="a"> KeyError</label>
+<label class="quiz-option"><input type="radio" name="python-w3-zh-q5" value="b"> ValueError</label>
+<label class="quiz-option"><input type="radio" name="python-w3-zh-q5" value="c"> 自动创建该键</label>
+<p class="quiz-result" aria-live="polite"></p>
+</div>
+<button type="button" class="quiz-check">检查答案</button>
+<p class="quiz-feedback" aria-live="polite"></p>
+</section>
+
 ## 第 3 周通关标准
 
 - [ ] 使用字符串方法清理和检查文本。
