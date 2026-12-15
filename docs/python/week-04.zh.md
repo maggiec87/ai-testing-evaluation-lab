@@ -1,0 +1,152 @@
+# 第 4 周：函数、参数与模块
+
+**建议用时：** 6 次学习，每次约 2 小时。**前置要求：** 第 1–3 周。
+
+## 本周目标
+
+编写可复用函数，区分参数和返回值，使用默认参数，导入模块，并能够独立测试函数。
+
+## 学习安排
+
+| 学习日 | 理论内容 | 实践成果 |
+|---|---|---|
+| 第 1 天 | 定义和调用函数 | 状态码分类函数 |
+| 第 2 天 | 参数与返回值 | 清理设备名称 |
+| 第 3 天 | 局部变量与作用域 | 推演函数调用 |
+| 第 4 天 | 默认参数和关键字参数 | 验证可配置输入 |
+| 第 5 天 | 模块与导入 | 将代码拆分成两个文件 |
+| 第 6 天 | 单元测试与复习 | 通过 pytest 测试 |
+
+## 1. 为什么需要函数
+
+函数是一个有名称、可以重复调用的代码块。一个好的函数通常只负责一件明确的事情。
+
+~~~python
+def is_success_status(status_code):
+    return 200 <= status_code <= 299
+
+result = is_success_status(200)
+print(result)
+~~~
+
+## 2. 参数与返回值
+
+参数写在函数定义中，调用函数时传入的值称为实参。return 将结果返回给调用者。
+
+~~~python
+def normalize_name(name):
+    cleaned_name = name.strip()
+    return cleaned_name
+
+device_name = normalize_name("  Router-A  ")
+print(device_name)
+~~~
+
+如果其他代码还需要使用结果，通常应该 return，而不是只用 print() 显示。
+
+## 3. 变量作用域
+
+在函数内部创建的变量通常是局部变量。尽量通过参数和返回值明确传递数据，不要过度依赖全局变量。
+
+## 4. 默认参数与关键字参数
+
+~~~python
+def is_valid_name(name, max_length=32):
+    cleaned = name.strip()
+    return 1 <= len(cleaned) <= max_length
+
+print(is_valid_name("Router-A"))
+print(is_valid_name("Router-A", max_length=16))
+~~~
+
+调用者没有提供参数时，Python 会使用默认值。
+
+## 5. 模块
+
+模块就是一个可以被其他 Python 文件导入的 Python 文件。
+
+~~~text
+my_project/
+  name_utils.py
+  main.py
+~~~
+
+name_utils.py：
+
+~~~python
+def normalize_name(name):
+    return name.strip()
+~~~
+
+main.py：
+
+~~~python
+from name_utils import normalize_name
+print(normalize_name("  Router-A  "))
+~~~
+
+## 6. 引导练习
+
+打开 [functions_practice.py](https://github.com/maggiec87/ai-testing-evaluation-lab/blob/main/01-python-fundamentals/week-04/functions_practice.py)，运行：
+
+~~~bash
+python 01-python-fundamentals/week-04/functions_practice.py
+~~~
+
+观察 validate_device_name()。它返回两个值：布尔验证结果和说明原因。分别测试空名称、有效名称和最大长度名称。
+
+## 7. 独立练习
+
+创建 01-python-fundamentals/week-04/my_functions.py。
+
+1. 编写 is_success_status(code)，判断状态码是否在 200–299。
+2. 编写 normalize_device_name(name)，去除首尾空格。
+3. 编写 validate_device_name(name, max_length=32)。
+4. 同时返回验证结果和可读的原因说明。
+5. 将可复用函数放入单独模块，再在主程序中导入。
+6. 测试最小值、最大值和无效输入。
+
+**进阶练习：** 增加规则，拒绝包含斜杠的名称。将规则单独封装并编写测试。
+
+## 8. 自动验证
+
+~~~bash
+python -m pytest 01-python-fundamentals/week-04 -v
+~~~
+
+阅读参数化测试中的输入和预期结果，解释每个测试为什么有必要。
+
+## 9. 自测题
+
+1. 形参和实参有什么区别？
+2. return 有什么作用？
+3. 为什么返回值通常比 print 更有用？
+4. 什么是模块？
+5. 调用时省略默认参数会怎样？
+
+<details><summary>查看参考答案</summary>
+
+1. 形参出现在函数定义中，实参是在调用时传入的值。
+2. 将结果返回给调用者，并结束当前函数调用。
+3. 调用者可以保存、比较、转换或测试返回值。
+4. 一个可以被导入的 Python 文件。
+5. Python 会使用默认值。
+
+</details>
+
+## 第 4 周通关标准
+
+- [ ] 定义并调用带参数的函数。
+- [ ] 使用返回值，并理解它与 print 的区别。
+- [ ] 使用默认参数。
+- [ ] 从另一个模块导入函数。
+- [ ] 让函数职责保持清晰。
+- [ ] 通过测试并解释一个边界测试。
+
+**提交证据：** 一个由两个文件组成的小程序、测试，以及函数职责划分说明。
+
+## 官方学习资源
+
+- [Python 官方教程：定义函数](https://docs.python.org/3/tutorial/controlflow.html#defining-functions)
+- [Python 官方教程：模块](https://docs.python.org/3/tutorial/modules.html)
+- [pytest：断言](https://docs.pytest.org/en/stable/how-to/assert.html)
