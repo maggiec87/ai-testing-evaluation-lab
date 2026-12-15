@@ -127,6 +127,39 @@
     const match=location.pathname.match(/week-(\d{2})/);
     if(match){
       const week=Number(match[1]);
+      if(week>=6 && week<=24 && !host.querySelector(".practice-lab-links")){
+        const panel=document.createElement("section");
+        panel.className="practice-lab-links";
+        const heading=document.createElement("h2");
+        heading.textContent=text("Runnable Python practice","可运行的 Python 练习");
+        const description=document.createElement("p");
+        description.textContent=text("Open the weekly source and test files in GitHub, then run the command below from the repository root.","在 GitHub 中打开本周代码和测试文件，然后在仓库根目录运行以下命令。");
+        const link=document.createElement("a");
+        const testLink=document.createElement("a");
+        const command=document.createElement("code");
+        if(week<=8){
+          const folder="02-practice-labs/week-"+String(week).padStart(2,"0");
+          link.href="https://github.com/maggiec87/ai-testing-evaluation-lab/tree/main/"+folder;
+          link.textContent=text("Open this week's practice folder","打开本周练习文件夹");
+          testLink.href=link.href;
+          testLink.textContent=text("View practice files","查看练习文件");
+          command.textContent="python -m pytest "+folder+" -v";
+        } else {
+          const file="course_labs/week_"+week+".py";
+          const testFile="course_labs/test_week_"+week+".py";
+          link.href="https://github.com/maggiec87/ai-testing-evaluation-lab/blob/main/"+file;
+          link.textContent=text("Open the Python practice module","打开 Python 练习模块");
+          testLink.href="https://github.com/maggiec87/ai-testing-evaluation-lab/blob/main/"+testFile;
+          testLink.textContent=text("View the pytest file","查看 pytest 测试文件");
+          command.textContent="python -m pytest "+testFile+" -v";
+        }
+        const links=document.createElement("p");
+        links.append(link,document.createTextNode(" · "),testLink);
+        const pre=document.createElement("pre");
+        pre.appendChild(command);
+        panel.append(heading,description,links,pre);
+        host.appendChild(panel);
+      }
       if(week>=6 && week<=24 && !host.querySelector(".course-quiz")){
         const stage=stageFor(week);
         if(stage) host.appendChild(makeQuiz(week,Number(stage[0])));
