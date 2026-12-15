@@ -1,6 +1,8 @@
 # 24-Week Learning Roadmap
 
-**Target effort:** approximately 2 hours per day, 6 days per week. This is an intensive learning plan, not a job-placement guarantee.
+**Target effort:** approximately 2 hours per day, 6 days per week. This is an intensive target, not a job-placement guarantee. If you cannot pass a checkpoint, repeat the relevant practice week before moving on.
+
+[Read how to study and complete each module](study-guide.md) · [Open the authoritative resource library](resources.md)
 
 ## Phase 1 — Python foundations (Weeks 1–5)
 
@@ -12,7 +14,7 @@
 | 4 | Functions, modules, imports | Reusable utility functions |
 | 5 | Files, JSON, exceptions, HTTP basics, Git | JSON reader and simple API request |
 
-**Checkpoint:** explain and modify your own beginner-level Python code.
+**Checkpoint:** explain and modify your own beginner-level Python code; use functions, collections, files, and exceptions in a small exercise.
 
 ## Phase 2 — Software testing foundations (Weeks 6–8)
 
@@ -22,7 +24,9 @@
 | 7 | Test design, equivalence partitioning, boundary values, decision tables | Test cases for a sample feature |
 | 8 | Defect reports, severity/priority, SQL basics, API concepts | Bug reports and SQL exercises |
 
-**Checkpoint:** write test cases with preconditions, steps, expected results, and evidence.
+**Checkpoint:** write test cases with preconditions, steps, expected results, and evidence. Explain why each test is valuable.
+
+Course materials: [Testing overview](testing/index.md), [Test design](testing/test-design.md), and [Bug reporting](testing/bug-reporting.md).
 
 ## Phase 3 — API and web automation (Weeks 9–12)
 
@@ -33,7 +37,7 @@
 | 11 | Playwright basics and browser assertions | Browser smoke tests |
 | 12 | Page Object Model, test data, CI with GitHub Actions | Automated test workflow |
 
-**Checkpoint:** run a small automated suite locally and in GitHub Actions.
+**Checkpoint:** run a small automated suite locally and in GitHub Actions; demonstrate that a deliberately failing test is detected.
 
 ## Phase 4 — LLM evaluation (Weeks 13–16)
 
@@ -44,7 +48,7 @@
 | 15 | Relevance, correctness, faithfulness, hallucination, consistency | Metric definitions and baseline |
 | 16 | Safety, refusal behavior, robustness, latency, cost | First LLM evaluation report |
 
-**Checkpoint:** evaluate the same dataset consistently and explain metric limitations.
+**Checkpoint:** evaluate the same dataset consistently, preserve raw outputs, and explain metric limitations and judge-model risks.
 
 ## Phase 5 — RAG and agent evaluation (Weeks 17–21)
 
@@ -56,7 +60,7 @@
 | 20 | Agent workflows, tool calling, state, retries, handoffs | Agent test scenarios |
 | 21 | Task completion, tool correctness, safety, resilience | Agent evaluation report |
 
-**Checkpoint:** identify whether a failure comes from retrieval, generation, orchestration, or a tool.
+**Checkpoint:** identify whether a failure comes from retrieval, generation, orchestration, or a tool. Support the diagnosis with traces and test evidence.
 
 ## Phase 6 — Portfolio and job preparation (Weeks 22–24)
 
@@ -71,18 +75,24 @@
 1. **API Automation Suite** — pytest, requests, positive/negative cases, clear reports, CI.
 2. **LLM Evaluation Framework** — curated dataset, evaluation criteria, repeatable scoring, error analysis.
 3. **RAG Evaluation Workbench** — retrieval metrics, answer grounding, citation checks, and unanswerable questions.
+4. **Agent Evaluation** — task completion, tool correctness, trace analysis, and resilience.
 
 A useful RAG domain is technical product documentation. Test whether answers are supported by source documents, whether citations point to the correct passages, and whether the system admits when the documentation does not contain an answer.
 
+[Read detailed project acceptance criteria](projects/index.md).
+
 ## Weekly study routine
 
-- 30 minutes: learn one core concept.
-- 60 minutes: write and run code or test cases.
-- 20 minutes: debug and explain what happened.
-- 10 minutes: record notes and commit the work.
+- 25 minutes: theory and concept notes.
+- 20 minutes: guided example.
+- 55 minutes: independent practice.
+- 10 minutes: debugging and evidence.
+- 10 minutes: review and Git commit.
 
 Reserve one lighter review day each week.
 
 ## Job-search strategy
 
-From around Week 12, compare real job descriptions for QA Automation Engineer, AI QA Engineer, LLM Application Tester, and AI Evaluation roles. Track recurring requirements and adjust the later weeks accordingly. An initial role in Python test automation or AI application QA may be a practical bridge toward more specialized AI evaluation work.
+From around Week 12, compare real job descriptions for QA Automation Engineer, AI QA Engineer, LLM Application Tester, and AI Evaluation roles. Track recurring requirements and adjust later weeks accordingly. An initial role in Python test automation or AI application QA may be a practical bridge toward more specialized AI evaluation work.
+
+**Important:** 24 weeks is an ambitious foundation-building schedule. Becoming competitive for an AI evaluation role may require additional time, deeper coding practice, and interview preparation. Judge progress by demonstrated skills and project evidence, not by the calendar alone.
