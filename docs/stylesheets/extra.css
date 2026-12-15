@@ -1,0 +1,18 @@
+.python-quiz {
+  margin: 1.5rem 0;
+  padding: 1rem 1.2rem;
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: .6rem;
+}
+.python-quiz .quiz-question {
+  margin: 1rem 0;
+  padding: .8rem;
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: .4rem;
+}
+.python-quiz .quiz-question p { margin-top: 0; font-weight: 600; }
+.python-quiz .quiz-option { display: block; margin: .35rem 0; cursor: pointer; }
+.python-quiz .quiz-question.is-correct { border-color: #2e7d32; }
+.python-quiz .quiz-question.is-incorrect { border-color: #c62828; }
+.python-quiz .quiz-feedback { font-weight: 600; margin-top: .8rem; }
+.python-quiz.is-passed { border-color: #2e7d32; }
