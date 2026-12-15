@@ -54,14 +54,38 @@ plugins:
             Software Testing: 软件测试
             Test Design: 测试设计
             Bug Reporting: 缺陷报告
+            Test Automation: 自动化测试
+            LLM Evaluation: LLM 评估
+            RAG and Agent Evaluation: RAG 与 Agent 评估
             Portfolio: 项目作品集
+            Week 6: 第 6 周
+            Week 7: 第 7 周
+            Week 8: 第 8 周
+            Week 9: 第 9 周
+            Week 10: 第 10 周
+            Week 11: 第 11 周
+            Week 12: 第 12 周
+            Week 13: 第 13 周
+            Week 14: 第 14 周
+            Week 15: 第 15 周
+            Week 16: 第 16 周
+            Week 17: 第 17 周
+            Week 18: 第 18 周
+            Week 19: 第 19 周
+            Week 20: 第 20 周
+            Week 21: 第 21 周
+            Week 22: 第 22 周
+            Week 23: 第 23 周
+            Week 24: 第 24 周
             Project Briefs: 项目要求
 
 extra_javascript:
   - javascripts/python-quiz.js
+  - javascripts/course-notes.js
 
 extra_css:
   - stylesheets/extra.css
+  - stylesheets/course-notes.css
 
 markdown_extensions:
   - admonition
