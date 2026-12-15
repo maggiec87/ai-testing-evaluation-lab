@@ -128,7 +128,7 @@ python -m pytest 01-python-fundamentals/week-03 -v
 
 </details>
 
-<section class="python-quiz" data-week="3" data-pass-score="4" data-next-url="../week-04/" data-next-label="进入第 4 周" data-already-message="本周已在当前浏览器中通关。" data-complete-message="通过：{score}/{total}。第 {week} 周已通关。">
+<section class="python-quiz" data-week="3" data-pass-score="4" data-incomplete-message="请完成全部 {total} 道题。已回答：{answered} 道。" data-fail-message="暂未通关：{score}/{total}。需要答对 {required} 题，请复习后重试。" data-next-url="../week-04/" data-next-label="进入第 4 周" data-already-message="本周已在当前浏览器中通关。" data-complete-message="通过：{score}/{total}。第 {week} 周已通关。">
 <h3>阶段测验 — 自动评分</h3>
 <p>请完成全部 5 道题，答对至少 4 题即可通关。通关状态仅保存在当前浏览器中。</p>
 <div class="quiz-question" data-answer="a" data-correct-text="回答正确" data-incorrect-text="回答不正确，正确答案">
