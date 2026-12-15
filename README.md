@@ -2,6 +2,8 @@
 
 [**Open the learning website**](https://maggiec87.github.io/ai-testing-evaluation-lab/) · [GitHub repository](https://github.com/maggiec87/ai-testing-evaluation-lab)
 
+**Languages:** English is available at the site root; choose **简体中文** from the language switcher to open the Chinese version under `/zh/`.
+
 A hands-on learning and portfolio repository focused on software testing, test automation, and the evaluation of AI applications.
 
 **Learning approach:** theory → guided example → independent practice → checkpoint → portfolio evidence.
