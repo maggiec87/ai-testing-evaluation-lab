@@ -40,7 +40,16 @@ markdown_extensions:
 
 nav:
   - Home: index.md
-  - Learning Roadmap: learning-roadmap.md
+  - Start Here:
+      - Study Guide: study-guide.md
+      - Learning Roadmap: learning-roadmap.md
+      - Resources: resources.md
   - Python:
       - Overview: python/index.md
       - Week 1: python/week-01.md
+  - Software Testing:
+      - Overview: testing/index.md
+      - Test Design: testing/test-design.md
+      - Bug Reporting: testing/bug-reporting.md
+  - Portfolio:
+      - Project Briefs: projects/index.md
