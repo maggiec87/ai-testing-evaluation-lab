@@ -32,8 +32,10 @@
           question.classList.toggle("is-incorrect", Boolean(selected && !isCorrect));
           const result = question.querySelector(".quiz-result");
           if (result) {
+            const correctOption = question.querySelector('input[value="' + question.dataset.answer + '"]');
+            const correctLabel = correctOption ? correctOption.closest(".quiz-option").textContent.trim() : "";
             result.textContent = selected
-              ? (isCorrect ? question.dataset.correctText : question.dataset.incorrectText)
+              ? (isCorrect ? question.dataset.correctText : question.dataset.incorrectText + ": " + correctLabel)
               : "";
           }
         });
