@@ -47,6 +47,10 @@ nav:
   - Python:
       - Overview: python/index.md
       - Week 1: python/week-01.md
+      - Week 2: python/week-02.md
+      - Week 3: python/week-03.md
+      - Week 4: python/week-04.md
+      - Week 5: python/week-05.md
   - Software Testing:
       - Overview: testing/index.md
       - Test Design: testing/test-design.md
