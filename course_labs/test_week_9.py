@@ -1,4 +1,4 @@
-from .week_09 import normalize_name
+from .week_9 import normalize_name
 import pytest
 def test_normalize(): assert normalize_name('  Office  AP ')=='Office AP'
 def test_blank():
