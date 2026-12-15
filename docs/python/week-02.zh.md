@@ -130,38 +130,38 @@ python -m pytest 01-python-fundamentals/week-02 -v
 
 </details>
 
-<section class="python-quiz" data-week="2" data-pass-score="4">
+<section class="python-quiz" data-week="2" data-pass-score="4" data-next-url="../week-03/" data-next-label="进入第 3 周" data-already-message="本周已在当前浏览器中通关。" data-complete-message="通过：{score}/{total}。第 {week} 周已通关。">
 <h3>阶段测验 — 自动评分</h3>
 <p>请完成全部 5 道题，答对至少 4 题即可通关。通关状态仅保存在当前浏览器中。</p>
-<div class="quiz-question" data-answer="b" data-correct-text="回答正确" data-incorrect-text="再检查一下">
+<div class="quiz-question" data-answer="b" data-correct-text="回答正确" data-incorrect-text="回答不正确，正确答案">
 <p>1. 哪个运算符用于比较两个值是否相等？</p>
 <label class="quiz-option"><input type="radio" name="python-w2-zh-q1" value="a"> =</label>
 <label class="quiz-option"><input type="radio" name="python-w2-zh-q1" value="b"> ==</label>
 <label class="quiz-option"><input type="radio" name="python-w2-zh-q1" value="c"> and</label>
 <p class="quiz-result" aria-live="polite"></p>
 </div>
-<div class="quiz-question" data-answer="b" data-correct-text="回答正确" data-incorrect-text="再检查一下">
+<div class="quiz-question" data-answer="b" data-correct-text="回答正确" data-incorrect-text="回答不正确，正确答案">
 <p>2. and 表达式为真需要满足什么条件？</p>
 <label class="quiz-option"><input type="radio" name="python-w2-zh-q2" value="a"> 至少一个条件为真</label>
 <label class="quiz-option"><input type="radio" name="python-w2-zh-q2" value="b"> 两个条件都为真</label>
 <label class="quiz-option"><input type="radio" name="python-w2-zh-q2" value="c"> 两个条件都为假</label>
 <p class="quiz-result" aria-live="polite"></p>
 </div>
-<div class="quiz-question" data-answer="b" data-correct-text="回答正确" data-incorrect-text="再检查一下">
+<div class="quiz-question" data-answer="b" data-correct-text="回答正确" data-incorrect-text="回答不正确，正确答案">
 <p>3. range(1, 4) 会产生哪些值？</p>
 <label class="quiz-option"><input type="radio" name="python-w2-zh-q3" value="a"> 1、2、3、4</label>
 <label class="quiz-option"><input type="radio" name="python-w2-zh-q3" value="b"> 1、2、3</label>
 <label class="quiz-option"><input type="radio" name="python-w2-zh-q3" value="c"> 0、1、2、3</label>
 <p class="quiz-result" aria-live="polite"></p>
 </div>
-<div class="quiz-question" data-answer="a" data-correct-text="回答正确" data-incorrect-text="再检查一下">
+<div class="quiz-question" data-answer="a" data-correct-text="回答正确" data-incorrect-text="回答不正确，正确答案">
 <p>4. 什么情况下 while 循环可能无限执行？</p>
 <label class="quiz-option"><input type="radio" name="python-w2-zh-q4" value="a"> 循环条件始终无法变为假</label>
 <label class="quiz-option"><input type="radio" name="python-w2-zh-q4" value="b"> 循环中使用了列表</label>
 <label class="quiz-option"><input type="radio" name="python-w2-zh-q4" value="c"> 循环中使用了 print</label>
 <p class="quiz-result" aria-live="polite"></p>
 </div>
-<div class="quiz-question" data-answer="b" data-correct-text="回答正确" data-incorrect-text="再检查一下">
+<div class="quiz-question" data-answer="b" data-correct-text="回答正确" data-incorrect-text="回答不正确，正确答案">
 <p>5. 本课程中 HTTP 404 属于哪一类？</p>
 <label class="quiz-option"><input type="radio" name="python-w2-zh-q5" value="a"> 成功</label>
 <label class="quiz-option"><input type="radio" name="python-w2-zh-q5" value="b"> 客户端错误</label>
